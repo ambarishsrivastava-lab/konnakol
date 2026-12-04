@@ -1,0 +1,171 @@
+% Not compiled; checked by reading only.
+% === PAGE 13 START ===
+% SRC p13: "Consider a solid conductor withoutany cavity"
+Consider a solid conductor without any cavity. If $\rho_o$ is the charge density function of the universe, let $\sigma_o$ be the charge density function on outer surface of the conductor such that net field in the conductor due to $\rho_o$ and $\sigma_o$ becomes zero. Now if we dig up neutral material from within the conductor to form a cavity, $\sigma_o$ should not change because $\rho_o$ \& $\sigma_o$ still maintain a zero field in the conductor matrix and by existence and uniqueness theorem this must be the only way to accomplish the zero field. Thus we have
+
+% SOURCE: page 13, diagram 1
+% GLOBAL ID: G18
+% FIGSPEC G18 | Two sketches in sequence with an arrow between them: (left) a solid conductor blob with no cavity, rho_o written outside at its top left, sigma_o written on its surface at the top right and "E = 0" inside; (right) the same blob after digging, now containing a white cavity, with the same three labels.
+%   | labels: rho_o (outside top left, both), sigma_o (surface top right, both), E=0 (inside, both)
+%   | arrows/senses: one arrow between the sketches, tail left head RIGHT (the digging step)
+%   | angles: none
+%   | contacts/attachments: none
+%   | layout: two blobs side by side with an arrow between | legible: yes
+\begin{center}
+\begin{adjustbox}{max width=0.7\linewidth}
+\begin{tikzpicture}[>=Stealth]
+% AUDIT KEY COORDS: blobL=(-1.6,-0.9) ellipse centre (0,0) 1.3x0.95; blobR centre (4.0,0) same, cavityR=(4.0,0) ellipse 0.5x0.35; arrow from (1.55,0) to (2.45,0) | CLEARANCES: labels >=3pt from surfaces
+%   | LABELS: rho_o (above left x2), sigma_o (above right on rim x2), E=0 (inside x2) | INVARIANT RELAXED: irregular conductor drawn as a smooth ellipse (schematic redraw)
+  \begin{scope}[on background layer]
+    \draw[fill=tintmath,draw=bookfg] (0,0) ellipse (1.3 and 0.95);
+    \draw[fill=tintmath,draw=bookfg] (4.0,0) ellipse (1.3 and 0.95);
+    \draw[fill=bookbg,draw=bookfg] (4.0,0) ellipse (0.5 and 0.35);
+  \end{scope}
+  \draw[->,accentnote,very thick] (1.55,0) -- (2.45,0);
+  \node[above left,font=\scriptsize] at (-0.85,0.72) {$\rho_o$};
+  \node[above left,font=\scriptsize] at (3.15,0.72) {$\rho_o$};
+  \tlbg[above right,font=\scriptsize]{0.85,0.78}{$\sigma_o$}
+  \tlbg[above right,font=\scriptsize]{4.85,0.78}{$\sigma_o$}
+  \node[font=\scriptsize] at (0,0) {$\vec{E}=0$};
+  \node[font=\scriptsize] at (3.15,-0.35) {$\vec{E}=0$};
+\end{tikzpicture}
+\end{adjustbox}
+\figcaption[fig:solid-to-cavity]{Digging a cavity out of a solid conductor leaves $\sigma_o$ and the zero field unchanged.}
+\end{center}
+
+% SRC p13: "CONCLUSION I FOR ANY CHARGE DISTRIBUTION"
+\begin{center}
+\textbf{\textcolor{accenthead}{CONCLUSION II: For any charge distribution in the universe, we can always generate zero field in the conductor (including one with a cavity) by a unique surface charge density $\sigma_o$ on outer surface of the conductor.}}
+\end{center}
+
+From Conclusion I \& II, we have a way of creating a zero field in a conductor such that cavity volume and cavity surface together produce a zero field in the conductor volume and universe, and outer surface of conductor together produce a zero field in the conductor volume. By uniqueness and existence theorem this must be the only way of creating zero field in the
+% PAGE 13 COMPLETE
+
+% === PAGE 14 START ===
+% SRC p14: "conductor Thus Ep I so Everywhere"
+conductor. Thus
+\[
+\vec{E}_{\rho_c} + \vec{E}_{\sigma_c} = 0 \quad\text{everywhere outside the cavity,}
+\]
+and
+\[
+\vec{E}_{\rho_o} + \vec{E}_{\sigma_o} = 0 \quad\text{everywhere in the volume of the conductor and its cavities.}
+\]
+
+Same principle also applies to conductors with multiple cavities as well, i.e.\ summation of field due to cavity surface and cavity volume charges is zero everywhere outside that cavity.
+
+% SRC p14: "Example A conductor C has a net"
+\examplehead[ex:two-cavities]{Conductor with two charged cavities}
+A conductor C has a net charge $2q$. Now two charges $q$ each are placed at centres of its two cavities as shown. Find (a) charge appearing on each surface, also comment on its distribution; (b) field and potential in cavities as a function of distance $r$ from their centres; (c) field and potential outside the conductor as a function of distance $r$ from its centre.
+
+% SOURCE: page 14, diagram 1
+% GLOBAL ID: G19
+% FIGSPEC G19 | A spherical conductor of radius 2a centred at C containing two spherical cavities of radius a with centres A and B. A charge q sits at each cavity centre; the cavity surfaces carry uniformly spread charges marked -q; the outer surface carries charges marked +q (top and bottom).
+%   | labels: C (conductor centre), A and B (cavity centres), q (at each cavity centre), -q (on each cavity surface), +q (outer surface, top and bottom), 2a (conductor radius), a (cavity radius)
+%   | arrows/senses: none
+%   | angles: none
+%   | contacts/attachments: q sits at each cavity centre; -q on cavity walls; +q on outer surface
+%   | layout: two cavities side by side inside the sphere | legible: yes
+\begin{center}
+\begin{adjustbox}{max width=0.5\linewidth}
+\begin{tikzpicture}[>=Stealth]
+% AUDIT KEY COORDS: C=(0,0) outer r=2; cavA=(-1.05,0) r=0.85, cavB=(1.05,0) r=0.85 | CLEARANCES: labels in metal or outside, >=3pt from walls
+%   | LABELS: C (below centre, haloed), A (above left of cavity A), B (above right of cavity B), q (above each cavity centre), -q (below each cavity, in metal), +q (above and below outer surface), 2a (radius arrow at 60deg), a (radius arrow in cavity B) | INVARIANT RELAXED: cavity centres placed so the centre label C stays clear of the cavity walls (sketch not to scale)
+  \begin{scope}[on background layer]
+    \draw[fill=tintmath,draw=bookfg] (0,0) circle (2);
+    \draw[fill=bookbg,draw=bookfg] (-1.05,0) circle (0.85);
+    \draw[fill=bookbg,draw=bookfg] (1.05,0) circle (0.85);
+  \end{scope}
+  \fill[bookfg] (-1.05,0) circle (0.06);
+  \fill[bookfg] (1.05,0) circle (0.06);
+  \node[above,font=\scriptsize] at (-1.05,0.1) {$q$};
+  \node[above,font=\scriptsize] at (1.05,0.1) {$q$};
+  \node[font=\scriptsize] at (-1.05,-1.1) {$-q$};
+  \node[font=\scriptsize] at (1.05,-1.1) {$-q$};
+  \node[above,font=\scriptsize] at (0,2.05) {$+q$};
+  \node[below,font=\scriptsize] at (0,-2.05) {$+q$};
+  \node[above left,font=\scriptsize] at (-1.55,0.42) {$A$};
+  \node[above right,font=\scriptsize] at (1.55,0.42) {$B$};
+  \tlbg[below,font=\scriptsize]{0,-0.06}{$C$}
+  \draw[->,muted] (0,0) -- (60:2);
+  \node[above right,font=\scriptsize] at (60:1.55) {$2a$};
+  \draw[->,muted] (1.05,0) -- ($(1.05,0)+(-35:0.85)$);
+  \node[below right,font=\scriptsize] at ($(1.05,0)+(-35:0.85)$) {$a$};
+\end{tikzpicture}
+\end{adjustbox}
+\figcaption[fig:two-cavity-charges]{Conductor C (net charge $2q$) with a charge $q$ at the centre of each of its two cavities.}
+\end{center}
+
+\textbf{Solution:} (a) Each cavity is shielded from middle and outer world, thus while considering distribution in the cavity we can treat everything outside it as good as non-existent. Also the cavity surface and volume charge must produce zero field everywhere outside the cavity; this is achieved by having a uniformly spread negative charges on cavity surface. Thus both cavities have uniformly spread $-q$ each on their surfaces as shown. Now by charge conservation, a $+q$ must move out to the outer surface of the conductor to compensate for a $-q$ appearing on cavity surface of each cavity. Thus outer surface gets a total charge of
+\[
+2q + q + q = 4q.
+\]
+% PAGE 14 COMPLETE
+
+% === PAGE 15 START ===
+% SRC p15: "Now for purpose of distribution of"
+Now for purpose of distribution of this charge, cavities are as good as non-existent due to shielding property ($\Rightarrow$ cavity surface and volume charge produce a zero field everywhere outside the cavity). Thus this $4q$ gets uniformly distributed on outer surface of the conductor.
+
+% SOURCE: page 15, diagram 1
+% GLOBAL ID: G20
+% FIGSPEC G20 | The same two-cavity conductor sketch repeated with the geometry labels used in the potential calculation: conductor radius 2a centred at C, cavities of radius a with centres A and B, and a radius r drawn from a cavity centre to its wall.
+%   | labels: C, A, B, 2a (conductor radius), a (cavity radius), r (cavity-centre-to-wall radius), q (at cavity centres)
+%   | arrows/senses: radius arrows only (2a from C to rim, r from cavity centre to its wall)
+%   | angles: none
+%   | contacts/attachments: r runs from cavity centre to the cavity wall
+%   | layout: as in the page-14 sketch | legible: yes
+\begin{center}
+\begin{adjustbox}{max width=0.42\linewidth}
+\begin{tikzpicture}[>=Stealth]
+% AUDIT KEY COORDS: C=(0,0) outer r=2; cavA=(-1.05,0) r=0.85, cavB=(1.05,0) r=0.85 | CLEARANCES: radius arrows inside their own region
+%   | LABELS: C (below centre, haloed), A (above left of cavity A), B (above right of cavity B), q (above each cavity centre), 2a (radius arrow at 120deg), r (radius arrow in cavity A) | INVARIANT RELAXED: same label-clearance adjustment as the page-14 sketch
+  \begin{scope}[on background layer]
+    \draw[fill=tintmath,draw=bookfg] (0,0) circle (2);
+    \draw[fill=bookbg,draw=bookfg] (-1.05,0) circle (0.85);
+    \draw[fill=bookbg,draw=bookfg] (1.05,0) circle (0.85);
+  \end{scope}
+  \fill[bookfg] (-1.05,0) circle (0.06);
+  \fill[bookfg] (1.05,0) circle (0.06);
+  \node[above,font=\scriptsize] at (-1.05,0.1) {$q$};
+  \node[above,font=\scriptsize] at (1.05,0.1) {$q$};
+  \node[above left,font=\scriptsize] at (-1.55,0.42) {$A$};
+  \node[above right,font=\scriptsize] at (1.55,0.42) {$B$};
+  \tlbg[below,font=\scriptsize]{0,-0.06}{$C$}
+  \draw[->,muted] (0,0) -- (120:2);
+  \node[above left,font=\scriptsize] at (120:1.55) {$2a$};
+  \draw[->,muted] (-1.05,0) -- ($(-1.05,0)+(145:0.85)$);
+  \node[above left,font=\scriptsize] at ($(-1.05,0)+(145:0.85)$) {$r$};
+\end{tikzpicture}
+\end{adjustbox}
+\figcaption[fig:two-cavity-geometry]{Geometry used for the field and potential inside a cavity ($r$ from the cavity centre).}
+\end{center}
+
+\textbf{(b)} Field inside the cavity surfaces must be $kq/r^2$ in both cavities, because cavity surface charges won't produce any field due to shell theorem ($r$ is the distance from cavity centre).
+
+Now potential of cavity surfaces must be same as the potential of the outer surface because entire conductor is an equipotential volume.
+
+Now potential of outer surface:
+\[
+V_{\text{outer}} = \frac{k\times 4q}{2a} = \frac{2kq}{a}
+\]
+($\Rightarrow$ cavities do not matter in computing work from $\infty$ to outer surface of conductor).
+
+Now inside cavity:
+\[
+E = \frac{kq}{r^2} = -\frac{dV}{dr}
+\quad\Rightarrow\quad V = \frac{kq}{r} + C,
+\]
+also $V(a) = V_{\text{outer}} = \dfrac{2kq}{a}$
+\[
+\Rightarrow\quad C + \frac{kq}{a} = \frac{2kq}{a}
+\quad\Rightarrow\quad C = \frac{kq}{a}
+\quad\Rightarrow\quad V = \frac{kq}{r} + \frac{kq}{a}.
+\]
+
+\textbf{(c)} For outside points, cavities are as good as non-existent, thus outside the conductor:
+\[
+V = \frac{k\times 4q}{r} = \frac{4kq}{r},
+\qquad
+E = \frac{k\times 4q}{r^2} = \frac{4kq}{r^2}.
+\]
+% PAGE 15 COMPLETE

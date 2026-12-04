@@ -1,0 +1,18 @@
+# Ledger — batch07 (pages 19–21)
+
+| # | source page | example/section | what the page shows | what I typeset | type | confidence |
+|---|---|---|---|---|---|---|
+| 1 | 19 | §14 continuation (Superposition for Non-Neutral Conductors) | page opens mid-sentence "…and its total charge were made η times then the new surface distribution is given by σ = ησ₀ + λσ₁ + μσ₂"; λ and μ are not re-defined on this page (they must be the scale factors of the surrounding distributions introduced in the §14 setup on p18) | formula as read; sentence continued from batch06 | UNCLEAR-GLYPH | medium |
+| 2 | 19 | Example 44.13 tag | source tag reads garbled in OCR ("PATHFINTER BUILD4"); image pass reads "Pathfinder" | titled "Pathfinder"; third-party source | THIRD-PARTY | medium |
+| 3 | 19 | Example 44.13, answer table | rows AB: −q₁/√2, AO: −√2q₂, BC: +q₁/√2, BO: 0, CD: +q₁/√2, CO: +√2q₂, DA: −q₁/√2, DO: 0. Recomputed from first principles: with field along AD, mirror symmetry (plane through O ‖ AB) and diagonal symmetry (plane A-C-O) give σ_AD(AB)=−q₁, σ_AD(AD)=σ_AD(BC)=0, σ_AD(AO)=−q₂, σ_AD(CO)=+q₂; superposing the AB and AD configurations with weight 1/√2 reproduces every one of the eight table values, and the total is zero | as read | OTHER | high |
+| 4 | 19 | figure G24 | pyramid frame with field arrow along A→D; charge labels q₁ (DC) and q₂ (OC); sign marks on the sketch are cramped | schematic TikZ pyramid, labels per problem text | REDRAWN-ART | medium |
+| 5 | 19 | figure G25 | decomposition of E along AC into two E/√2 components along AB and AD | vector parallelogram with haloed direction tags | REDRAWN-ART | medium |
+| 6 | 20 | Example 44.14 statement | forces read F₁ then F₂ ("…force becomes F₂"); OCR garbles them as F/FI | F₁, F₂ as read | UNCLEAR-GLYPH | medium |
+| 7 | 20 | Example 44.14, solution | F₁ = E₁Q (1), F₂ = (E₁+E₀)Q (2), E₀Q = F₂−F₁ ⇒ E₀ = (F₂−F₁)/Q; recomputed by hand, consistent (force on Q is Q times the field of the conductor at P; E₀ is the σ₀ contribution) | as read | OTHER | high |
+| 8 | 20 | figure G26 | three panels INITIAL / SECOND CASE / FINAL with σ₁, σ₀+σ₁, σ₀; Q and force arrows only in the first two; numerals (1), (2) under the first two captions | three-panel TikZ; blobs drawn as smooth ellipses | REDRAWN-ART | medium |
+| 9 | 21 | §15 heading | "15. FACING FACES OF CHARGED INFINITE (LARGE) SHEETS GET EQUAL AND OPPOSITE CHARGES" | topic heading as read (section numbers are implicit in the book's \topic style) | OTHER | high |
+| 10 | 21 | §15 derivation | flux argument forces σ₂ = −σ₁ (Q₂ = −Q₁ for equal facing areas); recomputed by hand (zero net flux through the cuboid whose end faces lie in the metals), consistent | as read | OTHER | high |
+| 11 | 21 | n-plate rule | extreme faces get (Σqᵢ)/2 each; Q₁ = Q₈ = (Q_A+Q_B+Q_C+Q_D)/2; both conservation and zero-metal-field arguments given; recomputed by hand, consistent | as read | OTHER | high |
+| 12 | 21 | figure G27 | dashed Gaussian cuboid through plates B and C, σ₁/σ₂ on facing surfaces, E arrow in the gap | schematic TikZ | REDRAWN-ART | high |
+| 13 | 21 | figure G28 | four plates with faces 1–8, Q_A..Q_D, Q₁/Q₈ on extreme faces, point P in the metal | P drawn inside plate A's metal — the only placement for which "net charge right of P = net charge left of P ⇒ Q₁ = Q₈" holds | FIGURE-vs-TEXT | medium |
+| 14 | 19–21 | page inventory | rows 19–21 confirmed against the page images; corrections: p19 first words "and its total charge were made" (mid-sentence, continues §14); p21 heading includes "(LARGE)" after INFINITE; p21 last words "i.e. Q₁ = Q₈." (the enumerated argument closes the page) | pageinventory rows stand with these corrections noted here | OTHER | high |

@@ -1,0 +1,137 @@
+% Not compiled; checked by reading only.
+% === PAGE 25 START ===
+% SRC p25: "fact to solve for the unknown charge flown"
+fact to solve for the unknown charge flown through the switch. Let charge flown through the switch be $x$; then net charge on innermost shell becomes $q - x$ and that on outer shell becomes $3q + x$. (All shells are thin, so for calculating any potential we don't need to consider surface-wise charges; rather we can consider combined charge for both surfaces of inner and outer shells. Had it been thick shells then we will need to consider charges surface-wise to calculate potentials.)
+
+Now let us equate potentials:
+\[
+V_{\text{in}} = k\,\frac{(q-x)}{r} + k\,\frac{2q}{2r} + k\,\frac{(3q+x)}{3r} = k\,\frac{6q}{3r} = V_{\text{out}} \quad (1)
+\]
+(note: for outer shell potential, radius for each charge is $3r$, outside on surface point of shell.)
+
+Now solving equation (1) for $x$:
+\[
+x = \frac{3q}{2}.
+\]
+Thus a total charge of $\dfrac{3q}{2}$ flows from inner shell to outer shell.
+
+\topic{Small Radii Patches on an Isolated Conductor Have Higher Charge Densities}
+
+To illustrate this fact we connect two conducting spheres with a very long conducting wire, so as to make the potentials of the spheres equal. (The whole system now behaves like a single conductor.) Now
+\[
+V_1 = V_2 \;\Rightarrow\; \frac{1}{4\pi\varepsilon_0}\,\frac{\sigma_1 \times 4\pi r^2}{r} = \frac{1}{4\pi\varepsilon_0}\,\frac{\sigma_2 \times 4\pi R^2}{R}
+\]
+
+% SOURCE: page 25, diagram 2
+% GLOBAL ID: G36
+% FIGSPEC G36 | Two conducting spheres of different sizes joined by a long wire: small sphere (radius r, surface density sigma_1) on the left, large sphere (radius R, surface density sigma_2) on the right. The wire leaves the top of each sphere and runs horizontally between them.
+%   | labels: r, sigma_1 (small sphere), R, sigma_2 (large sphere)
+%   | arrows/senses: none
+%   | angles: none
+%   | contacts/attachments: wire attached at the top of both spheres
+%   | layout: small sphere left, large sphere right, wire above | legible: yes
+\begin{center}
+\begin{adjustbox}{max width=0.6\linewidth}
+\begin{tikzpicture}[>=Stealth]
+% AUDIT KEY COORDS: small sphere (0,0) r=0.55; large sphere (4.8,0) R=1.05; wire y=1.35 | CLEARANCES: labels >=3pt from rims
+%   | LABELS: r below small sphere, R below large sphere, sigma_1 left of small sphere, sigma_2 right of large sphere
+  \draw[fill=tintmath,draw=bookfg] (0,0) circle (0.55);
+  \draw[fill=tintnote,draw=bookfg] (4.8,0) circle (1.05);
+  \draw[bookfg,rounded corners=4pt] (0,0.55) -- (0,1.35) -- (4.8,1.35) -- (4.8,1.05);
+  \node[below,font=\scriptsize] at (0,-0.62) {$r$};
+  \node[below,font=\scriptsize] at (4.8,-1.12) {$R$};
+  \node[left,font=\scriptsize] at (-0.6,0) {$\sigma_1$};
+  \node[right,font=\scriptsize] at (5.9,0) {$\sigma_2$};
+\end{tikzpicture}
+\end{adjustbox}
+\figcaption[fig:two-spheres-wire]{Two spheres (radii $r$ and $R$) held at equal potential by a very long wire.}
+\end{center}
+% PAGE 25 COMPLETE
+
+% === PAGE 26 START ===
+% SRC p26: "sigma1 r = sigma2 R or sigma1/sigma2 = R/r"
+\[
+\sigma_1 r = \sigma_2 R
+\qquad\text{or}\qquad
+\frac{\sigma_1}{\sigma_2} = \frac{R}{r}
+\]
+Thus we see that the sphere with smaller radius of curvature has a larger density. Even though we have done our calculations for a special case, in general also we can say that convex patches of smaller radii of curvature will have larger charge densities.
+
+Caution: It does not mean that concave patches will have charge densities of opposite polarity. In fact we have already shown that an isolated conductor cannot simultaneously have positive and negative charge densities. The equation $\left(\sigma \propto \frac{1}{r}\right)$ is not quantitatively true; actual relation between charge density and Gaussian curvature $\left(\frac{1}{R_1} + \frac{1}{R_2}\right)$ is complicated and far beyond scope of study at JEE level.
+
+\topic{Understanding Charge Density Magnitude}
+
+The adjacent figure shows two patches with different radii of curvature. It can be seen that where radius of curvature is small, the field vectors from adjoining areas add up at a very small angle, thus giving a large resultant, which has to be cancelled by local patch (to make net field zero in metal matrix); thus due to small radius of curvature, $\sigma$ has to be large. At a place where radius of curvature is large, these vectors from surrounding yield a smaller resultant field and accordingly small charge density is required to cancel its field.
+
+% SOURCE: page 26, diagram 1
+% GLOBAL ID: G37
+% FIGSPEC G37 | Two curved surface patches drawn as arcs. Left patch: small radius of curvature; two field vectors arriving from the adjoining areas are nearly parallel (small mutual angle) and their large resultant is drawn into the metal. Right patch: large radius of curvature; the arriving vectors are spread at a wider angle and the resultant is small. Labels LARGE RESULTANT and SMALL RESULTANT mark the two resultants.
+%   | labels: LARGE RESULTANT (left), SMALL RESULTANT (right)
+%   | arrows/senses: field vectors (accentmath) pointing towards the patches; resultants (accentwarn) pointing into the metal
+%   | angles: left pair nearly parallel; right pair clearly spread
+%   | contacts/attachments: vectors end just above each patch
+%   | layout: two patch groups side by side | legible: yes (qualitative sketch)
+\begin{center}
+\begin{adjustbox}{max width=0.8\linewidth}
+\begin{tikzpicture}[>=Stealth]
+% AUDIT KEY COORDS: left patch arc centre (0,-0.9) r=1.1 from 55 to 125 deg; right patch arc centre (5,-2.2) r=2.6 from 60 to 120 deg; resultants (0,0.3)->(0,-0.6) and (5.05,0.5)->(5.05,0.05) | CLEARANCES: labels >=3pt from arcs
+%   | LABELS: LARGE RESULTANT right of left resultant, SMALL RESULTANT right of right resultant | INVARIANT RELAXED: qualitative sketch redrawn with clean arcs
+  \draw[bookfg,very thick] ([shift={(0,-0.9)}]55:1.1) arc[start angle=55,end angle=125,radius=1.1];
+  \vecdraw{accentmath}{-1.4,1.7}{-0.4,0.4}
+  \vecdraw{accentmath}{0.2,2.0}{0.5,0.45}
+  \vecdraw{accentwarn}{0,0.3}{0,-0.6}
+  \node[right,font=\scriptsize,align=left] at (0.35,-0.35) {LARGE\\RESULTANT};
+  \begin{scope}[shift={(5,0)}]
+    \draw[bookfg,very thick] ([shift={(0,-2.2)}]60:2.6) arc[start angle=60,end angle=120,radius=2.6];
+    \vecdraw{accentmath}{-1.7,2.3}{-0.7,0.8}
+    \vecdraw{accentmath}{2.0,1.6}{0.6,0.75}
+    \vecdraw{accentwarn}{0.05,0.5}{0.05,0.05}
+    \node[right,font=\scriptsize,align=left] at (0.5,0.15) {SMALL\\RESULTANT};
+  \end{scope}
+\end{tikzpicture}
+\end{adjustbox}
+\figcaption[fig:curvature-patches]{Small-radius patch: adjoining field vectors add at a small angle giving a large resultant, so local $\sigma$ must be large; large-radius patch: smaller resultant.}
+\end{center}
+
+\topic{Corona Discharge}
+
+As discussed in previous section, the regions of small radii of curvature get greater charge density; thus if there are any pointed features on a conductor, they acquire very high charge density. Also recall that electric field in vicinity of
+% PAGE 26 COMPLETE
+
+% === PAGE 27 START ===
+% SRC p27: "a conductor is sigma/epsilon0"
+a conductor is $\sigma/\varepsilon_0$. Thus at regions of small radii, electric field outside the conductor may become very high, which can ionise the surrounding air and hence make it conducting. In that case the charged conductor may start getting discharged by either gaining or losing electrons from surrounding air. This discharging is usually accompanied by energy dissipation in form of crackling sound and lightning; this phenomenon is called corona discharge.
+
+\topic{Lightning Conductor}
+
+As discussed in previous section, the air near the pointed features on a conductor can become conducting due to high charge density. To prevent buildings from lightning we use this phenomenon. A pointed conductor is provided at the top of the buildings which is connected to earth on the other side. This provides a pathway to atmospheric lightning thus preventing the buildings from harm.
+
+\topic{Earthing}
+
+Recall that any conductor is an equipotential volume. The earth is also a conductor (due to various minerals and moisture present in it). Thus whenever a conductor is connected to earth through a connecting wire, its potential also becomes equal to earth's potential. Since earth is a very large sphere, therefore small amount of charge flowing into earth or leaving from earth does not affect its potential. For purpose of calculations conventionally assumed
+\[
+V_{\text{earth}} = 0
+\]
+
+% SOURCE: page 27, marginal sketch
+% GLOBAL ID: G38
+% FIGSPEC G38 | Small marginal sketch of the standard electrical earthing symbol: a vertical lead ending in three horizontal bars of decreasing width.
+%   | labels: none
+%   | arrows/senses: none
+%   | angles: none
+%   | contacts/attachments: vertical lead at the top
+%   | layout: small symbol beside the EARTHING text | legible: yes
+\begin{center}
+\begin{adjustbox}{max width=0.16\linewidth}
+\begin{tikzpicture}[>=Stealth]
+% AUDIT KEY COORDS: lead (0,0.9)->(0,0); bars at y=0,-0.2,-0.4 with half-widths 0.45/0.3/0.15 | CLEARANCES: n/a
+%   | LABELS: none
+  \draw[bookfg,thick] (0,0.9) -- (0,0);
+  \draw[bookfg,thick] (-0.45,0) -- (0.45,0);
+  \draw[bookfg,thick] (-0.3,-0.2) -- (0.3,-0.2);
+  \draw[bookfg,thick] (-0.15,-0.4) -- (0.15,-0.4);
+\end{tikzpicture}
+\end{adjustbox}
+\figcaption[fig:earth-symbol]{Symbol for earthing.}
+\end{center}
+% PAGE 27 COMPLETE

@@ -1,0 +1,253 @@
+% Not compiled; checked by reading only.
+% === PAGE 4 START ===
+% SRC p4: "of work doneby electrostaticforce thus entire"
+of work done by electrostatic force, thus entire conductor volume must be an equipotential volume.
+
+% SRC p4: "Example Can a field line originating from"
+\examplehead[ex:field-line-self]{Can a field line end on the same conductor?}
+Can a field line originating from a conductor terminate on the same conductor as shown in the figure (Fig.~\ref{fig:field-line-self})?
+
+\textbf{Solution:} As we move along a field line, the potential always decreases, however a conductor is equipotential everywhere, thus a field line to itself would mean that conductor is at a lower potential than itself which is absurd. i.e.\ it is not possible.
+
+% SOURCE: page 4, diagram 1
+% GLOBAL ID: G6
+% FIGSPEC G6 | A single irregular conductor blob with one field line that leaves its upper surface, loops outside the blob and returns to its lower surface; one arrowhead on the line pointing from the starting region to the ending region.
+%   | labels: none
+%   | arrows/senses: field line runs from upper surface, out and around, back to lower surface; arrowhead along the path in the direction of travel
+%   | angles: none
+%   | contacts/attachments: both ends of the field line touch the blob surface
+%   | layout: blob centred, loop outside | legible: yes
+\begin{center}
+\begin{adjustbox}{max width=0.4\linewidth}
+\begin{tikzpicture}[>=Stealth]
+% AUDIT KEY COORDS: blob=(0,0) ellipse 0.95x0.7 | CLEARANCES: field loop peak 0.75 above blob top
+%   | LABELS: none | INVARIANT RELAXED: irregular blob drawn as a smooth ellipse (schematic redraw)
+  \begin{scope}[on background layer]
+    \draw[fill=tintnote,draw=bookfg] (0,0) ellipse (0.95 and 0.7);
+  \end{scope}
+  \draw[->,bookfg] (-0.35,0.66) .. controls (-1.15,1.55) and (1.35,1.35) .. (0.42,-0.67);
+\end{tikzpicture}
+\end{adjustbox}
+\figcaption[fig:field-line-self]{A field line originating from and terminating on the same conductor.}
+\end{center}
+
+% SRC p4: "EXAMPLE Aand B are two"
+\examplehead[ex:field-lines-two-conductors]{Two conductors with two opposing field lines}
+A and B are two conductors whose two field lines are shown. Is this type of field line pattern possible?
+
+\textbf{Solution:} Upper field line implies that B is at lower potential than A, however lower field line implies that A is at lower potential than B, this is an obvious contradiction. i.e.\ this type of field lines are not possible.
+
+% SOURCE: page 4, diagram 2
+% GLOBAL ID: G7
+% FIGSPEC G7 | Two conductor blobs side by side, A (left) and B (right). The upper field line starts on A and ends on B with the arrowhead pointing toward B; the lower field line starts on B and ends on A with the arrowhead pointing toward A.
+%   | labels: A (inside left blob), B (inside right blob)
+%   | arrows/senses: upper line tail on A head on B (points RIGHT); lower line tail on B head on A (points LEFT)
+%   | angles: none
+%   | contacts/attachments: each field line ends on a blob surface
+%   | layout: A left, B right, two arcs between them | legible: yes
+\begin{center}
+\begin{adjustbox}{max width=0.5\linewidth}
+\begin{tikzpicture}[>=Stealth]
+% AUDIT KEY COORDS: A=(0,0) ellipse 0.8x0.6, B=(2.8,0) ellipse 0.8x0.6 | CLEARANCES: field arcs peak 0.55 above/below blob tops
+%   | LABELS: A (inside left), B (inside right) | INVARIANT RELAXED: irregular blobs drawn as smooth ellipses (schematic redraw)
+  \begin{scope}[on background layer]
+    \draw[fill=tintmath,draw=bookfg] (0,0) ellipse (0.8 and 0.6);
+    \draw[fill=tintnote,draw=bookfg] (2.8,0) ellipse (0.8 and 0.6);
+  \end{scope}
+  \node[font=\scriptsize] at (0,0) {$A$};
+  \node[font=\scriptsize] at (2.8,0) {$B$};
+  \draw[->,bookfg] (0.25,0.56) .. controls (0.7,1.25) and (2.1,1.25) .. (2.55,0.56);
+  \draw[->,bookfg] (2.55,-0.56) .. controls (2.1,-1.25) and (0.7,-1.25) .. (0.25,-0.56);
+\end{tikzpicture}
+\end{adjustbox}
+\figcaption[fig:field-lines-A-B]{Two conductors A and B with two field lines running in opposite senses.}
+\end{center}
+
+% SRC p4: "4 NEARTHESURFACE OF A CONDUCTOR"
+\topic{Near the Surface of a Conductor Field Lines are $\perp$ to Surface}
+
+Consider a closed path ABCD very near to the surface of the conductor with sides AD and BC negligibly small. The net work done in this closed path must be zero. However since field at CD $= 0$ (i.e.\ conductor material) i.e.\ work done along AB must also be zero. This is possible if and only if tangential
+
+% SOURCE: page 4, diagram 3
+% GLOBAL ID: G8
+% FIGSPEC G8 | A hatched conductor with a horizontal top surface; a thin rectangle ABCD sits just above the surface: A top-left, B top-right, C bottom-right (just above the surface), D bottom-left. A small arrow on side AB points from A toward B. The words "Conductor matrix" are written inside the conductor.
+%   | labels: A (above left corner), B (above right corner), C (right of corner), D (left of corner), Conductor matrix (inside the conductor)
+%   | arrows/senses: one arrow on AB, tail left, head RIGHT (path direction A to B)
+%   | angles: none
+%   | contacts/attachments: side CD runs parallel to and just above the conductor surface
+%   | layout: rectangle above a horizontal hatched surface | legible: yes
+\begin{center}
+\begin{adjustbox}{max width=0.55\linewidth}
+\begin{tikzpicture}[>=Stealth]
+% AUDIT KEY COORDS: surface y=0 from x=-1.8 to 1.8, conductor block to y=-0.9; A=(-1.0,0.55), B=(1.0,0.55), C=(1.0,0.1), D=(-1.0,0.1) | CLEARANCES: gap CD-to-surface = 0.1
+%   | LABELS: A (above A), B (above B), C (right of C), D (left of D), Conductor matrix (inside block) | INVARIANT RELAXED: none
+  \begin{scope}[on background layer]
+    \draw[fill=tintmath,draw=bookfg] (-1.8,-0.9) rectangle (1.8,0);
+    \fill[pattern=north east lines,pattern color=muted] (-1.8,-0.9) rectangle (1.8,-0.62);
+  \end{scope}
+  \draw[bookfg] (-1.0,0.55) rectangle (1.0,0.1);
+  \draw[->,muted,thick] (-0.35,0.55) -- (0.35,0.55);
+  \node[above,font=\scriptsize] at (-1.0,0.55) {$A$};
+  \node[above,font=\scriptsize] at (1.0,0.55) {$B$};
+  \node[right,font=\scriptsize] at (1.0,0.1) {$C$};
+  \node[left,font=\scriptsize] at (-1.0,0.1) {$D$};
+  \node[font=\scriptsize] at (0,-0.32) {Conductor matrix};
+\end{tikzpicture}
+\end{adjustbox}
+\figcaption[fig:closed-path-abcd]{Closed path ABCD just outside a conductor surface, with AD and BC negligibly small.}
+\end{center}
+% PAGE 4 COMPLETE
+
+% === PAGE 5 START ===
+% SRC p5: "field at AB is zero Field"
+field at AB is zero. $\Rightarrow$ Field lines must be $\perp$ to surface of the conductor.
+
+% SRC p5: "5 FIELDNEARSURFACE OFCONDUCTOR IS"
+\topic{Field Near Surface of Conductor is $\sigma/\varepsilon_0$}
+
+Consider a pill shaped Gaussian surface near the surface of a conductor. Applying Gauss law:
+\[
+ES = \frac{\sigma S}{\varepsilon_0}
+\quad\Rightarrow\quad
+E = \frac{\sigma}{\varepsilon_0}.
+\]
+
+\begin{itemize}
+\item Here $\sigma$ is local charge density.
+\item Here $E$ is due to all charges in the universe not just due to conductor alone (though $\sigma$ will depend on configuration of the universe).
+\end{itemize}
+
+% SOURCE: page 5, diagram 1
+% GLOBAL ID: G9
+% FIGSPEC G9 | A conductor with a horizontal top surface; a small pill-shaped (flat cylinder) Gaussian surface straddles the surface, half in air and half in the metal. An arrow labelled E points UP away from the pillbox top; sigma is written at the surface beside the pillbox; S marks the flat top face of the pillbox.
+%   | labels: E (left of the up arrow), sigma (right of the surface line), S (at the pillbox top face)
+%   | arrows/senses: E arrow tail at pillbox top head UP
+%   | angles: none
+%   | contacts/attachments: pillbox straddles the surface, its mid-plane on the surface line
+%   | layout: pillbox centred on a horizontal surface | legible: yes
+\begin{center}
+\begin{adjustbox}{max width=0.5\linewidth}
+\begin{tikzpicture}[>=Stealth]
+% AUDIT KEY COORDS: surface y=0 from x=-1.8 to 1.8, conductor to y=-1.1; pillbox=(-0.45,-0.3) to (0.45,0.3) | CLEARANCES: E arrow starts 0.15 above pillbox
+%   | LABELS: E (left of arrow), sigma (right of surface), S (right of pillbox top) | INVARIANT RELAXED: none
+  \begin{scope}[on background layer]
+    \draw[fill=tintmath,draw=bookfg] (-1.8,-1.1) rectangle (1.8,0);
+  \end{scope}
+  \draw[fill=bookbg,draw=bookfg] (-0.45,-0.3) rectangle (0.45,0.3);
+  \draw[bookfg] (-0.45,0) -- (0.45,0);
+  \draw[->,accentwarn,thick] (0,0.45) -- (0,1.25);
+  \node[left,font=\scriptsize] at (-0.05,0.95) {$E$};
+  \node[right,font=\scriptsize] at (0.85,0.12) {$\sigma$};
+  \node[right,font=\scriptsize] at (0.5,0.3) {$S$};
+\end{tikzpicture}
+\end{adjustbox}
+\figcaption[fig:pillbox-surface]{Pill-shaped Gaussian surface straddling a conductor surface.}
+\end{center}
+
+% SRC p5: "G ELECTROSTATIC PRESSURE AT SURFAEOF"
+\topic{Electrostatic Pressure at Surface of Conductor is $\sigma^2/2\varepsilon_0$ ($= \frac{1}{2}\varepsilon_0 E^2$)}
+
+Field near surface $= \dfrac{\sigma}{\varepsilon_0}\,\hat{n}$ where $\hat{n}$ is normal to surface. Let $E_1$ be contribution of the local patch and let $E_2$ be the contribution due to rest of the universe. Now for just outside conductor:
+\begin{align}
+\vec{E}_1 + \vec{E}_2 &= \frac{\sigma}{\varepsilon_0}\,\hat{n} \tag{i}\\
+-\vec{E}_1 + \vec{E}_2 &= 0 \tag{ii}
+\end{align}
+From (i) and (ii), $\vec{E}_1 = \vec{E}_2 = \dfrac{\sigma}{2\varepsilon_0}\,\hat{n}$. Now let $ds$ be the local patch area, then:
+\[
+dF = \sigma\, ds \times E_2 = \frac{\sigma^2}{2\varepsilon_0}\, ds\,\hat{n}
+\]
+Now pressure $P = \dfrac{dF}{ds} = \dfrac{\sigma^2}{2\varepsilon_0}$
+\[
+\Rightarrow\quad P = \frac{\sigma^2}{2\varepsilon_0}
+\]
+Also $u = \frac{1}{2}\varepsilon_0 E^2 = \frac{1}{2}\varepsilon_0\left(\frac{\sigma}{\varepsilon_0}\right)^2 = \frac{\sigma^2}{2\varepsilon_0} = P$.
+
+% SOURCE: page 5, diagram 2
+% GLOBAL ID: G10
+% FIGSPEC G10 | A conductor with a horizontal top surface; a small patch ds is marked on the surface. Two arrows E1 and E2 point UP away from the patch (E1 tilted slightly left, E2 tilted slightly right), and the outward normal n-hat is drawn as a further arrow pointing UP.
+%   | labels: ds (at the patch), E1 (left of its arrow), E2 (right of its arrow), n-hat (right of the normal arrow)
+%   | arrows/senses: E1 tail at patch head UP(LEFT-tilted); E2 tail at patch head UP(RIGHT-tilted); n-hat tail at patch head UP
+%   | angles: none
+%   | contacts/attachments: all three arrow tails sit on the patch
+%   | layout: patch centred on a horizontal surface | legible: yes
+\begin{center}
+\begin{adjustbox}{max width=0.5\linewidth}
+\begin{tikzpicture}[>=Stealth]
+% AUDIT KEY COORDS: surface y=0 from x=-1.8 to 1.8, conductor to y=-1.1; patch=(-0.3,0) to (0.3,0) | CLEARANCES: arrow labels >=3pt from arrows
+%   | LABELS: ds (below patch, haloed), E1 (left of E1 arrow), E2 (right of E2 arrow), n-hat (right of normal arrow) | INVARIANT RELAXED: none
+  \begin{scope}[on background layer]
+    \draw[fill=tintmath,draw=bookfg] (-1.8,-1.1) rectangle (1.8,0);
+  \end{scope}
+  \draw[line width=2.6pt,accentwarn] (-0.3,0) -- (0.3,0);
+  \vecdraw{accentwarn}{0.0,0.05}{-0.25,1.15}
+  \node[left,font=\scriptsize] at (-0.25,1.15) {$E_1$};
+  \vecdraw{accentwarn}{0.0,0.05}{0.3,1.15}
+  \node[right,font=\scriptsize] at (0.3,1.15) {$E_2$};
+  \draw[->,muted,thick] (0.55,0) -- (0.75,1.0);
+  \node[right,font=\scriptsize] at (0.75,1.0) {$\hat{n}$};
+  \tlbg[below,font=\scriptsize]{0,-0.08}{$ds$}
+\end{tikzpicture}
+\end{adjustbox}
+\figcaption[fig:pressure-patch]{Local patch $ds$ on a conductor surface with $\vec{E}_1$, $\vec{E}_2$ and the outward normal $\hat{n}$.}
+\end{center}
+% PAGE 5 COMPLETE
+
+% === PAGE 6 START ===
+% SRC p6: "Example Whena solid conducting sphere ofradius"
+\examplehead[ex:hemisphere-force]{Force ripping apart the hemispheres of a charged sphere}
+When a solid conducting sphere of radius $R$ is placed in a uniform electric field $E_0$, the electric force ripping apart its two hemispheres is $F$. By what factor does this force increase if we take a sphere of radius $nR$ and increase the field to $nE_0$?
+
+\textbf{Solution:} Recall that charge distribution is of the form $\sigma_0\cos\theta$ with $\sigma_0 = 3\varepsilon_0 E_0$. Now consider a patch of area $ds$ at an angle $\theta$. Electrostatic force on this $dF = P\,ds$
+\[
+\Rightarrow\quad dF = \frac{\left(3\varepsilon_0 E_0\cos\theta\right)^2}{2\varepsilon_0}\, ds
+\quad\Rightarrow\quad dF \propto E_0^2\, ds.
+\]
+Now when radius of sphere is made $n$ times and electric field is made $n$ times, surface area becomes $n^2$ times, thus force becomes $n^4 F$.
+
+% SOURCE: page 6, diagram 1
+% GLOBAL ID: G11
+% FIGSPEC G11 | A conducting sphere in the uniform field E0 (field arrows outside pointing RIGHT on both sides); a small patch ds is marked on the upper-right rim; a radius runs from the centre to the patch and the angle theta is marked at the centre between that radius and the horizontal field direction (toward the right).
+%   | labels: E0 (above top-left field arrow), ds (outside the rim near the patch), theta (mid-angle ~25deg, outside the arc at the centre)
+%   | arrows/senses: four field arrows, tails left heads RIGHT (two per side of the sphere)
+%   | angles: theta at the sphere centre, between the ray toward the patch (~50 deg) and the horizontal ray toward the field direction (0 deg)
+%   | contacts/attachments: the patch lies on the rim; the radius joins centre to patch
+%   | layout: sphere centred, patch upper right | legible: yes
+\begin{center}
+\begin{adjustbox}{max width=0.55\linewidth}
+\begin{tikzpicture}[>=Stealth]
+% AUDIT KEY COORDS: O=(0,0), rS=1.2, patch at 50deg on rim: (0.771,0.919) | CLEARANCES: theta arc r=0.4 at O, ds label 0.25 outside rim
+%   | LABELS: E0 (above top-left arrow), ds (above right of patch), theta (mid-angle, outside arc) | INVARIANT RELAXED: none
+  \pgfmathsetmacro{\angP}{50}
+  \begin{scope}[on background layer]
+    \draw[fill=tintmath,draw=bookfg] (0,0) circle (1.2);
+  \end{scope}
+  \coordinate (O) at (0,0);
+  \coordinate (Ps) at (\angP:1.2);
+  \draw[->,muted,thick] (-2.5,0.6) -- (-1.35,0.6);
+  \draw[->,muted,thick] (-2.5,-0.6) -- (-1.35,-0.6);
+  \draw[->,muted,thick] (1.35,0.6) -- (2.5,0.6);
+  \draw[->,muted,thick] (1.35,-0.6) -- (2.5,-0.6);
+  \node[above,font=\scriptsize] at (-2.0,0.6) {$\vec{E}_0$};
+  \draw[muted] (O) -- (2.2,0);
+  \draw[bookfg] (O) -- (Ps);
+  \draw[bookfg] (O) ++(0:0.4) arc (0:\angP:0.4);
+  \node[font=\scriptsize] at (25:0.6) {$\theta$};
+  \draw[line width=2.4pt,accentwarn] ($(Ps)+(-0.092,-0.077)$) -- ($(Ps)+(0.092,0.077)$);
+  \node[above right,font=\scriptsize] at (0.95,1.12) {$ds$};
+\end{tikzpicture}
+\end{adjustbox}
+\figcaption[fig:sphere-patch-ds]{Patch $ds$ at angle $\theta$ on a conducting sphere held in a uniform field $\vec{E}_0$.}
+\end{center}
+
+% SRC p6: "7 Existence THEOREM"
+\topic{Existence Theorem}
+
+For a given charge configuration of the universe and a given total charge on the conductor, there always exists a charge configuration of the conductor for which field inside the conductor can be made zero throughout (or the conductor can become equipotential). The theorem is not explicitly within JEE syllabus but plays an important role in understanding the important property of electrostatic shielding hence we have stated here (without proof). (The proof involves an understanding of theory of partial differential equations).
+
+% SRC p6: "8 UNIQUENESS THEOREM"
+\topic{Uniqueness Theorem}
+
+For a given total charge on a conductor and a charge configuration of the universe, the charge configuration of the conductor for which field in the conductor becomes zero will be unique (if exists).
+
+$\Rightarrow$ Existence theorem says that there exists at least one configuration of the conductor for which field inside can become zero, while uniqueness theorem says that there exists at most one such configuration, combining these two theorems we can say that there exists one
+% PAGE 6 COMPLETE

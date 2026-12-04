@@ -1,0 +1,84 @@
+# Cumulative label/slugs registry — Chapter 44 (Conductor)
+# Examples: 27 total (44.1-44.27). Figures: G1-G48 (G40 skipped, see ledger10) = Figures 44.1-44.48 minus one slot.
+
+## Examples
+44.1  ex:uniform-field-sphere
+44.2  ex:point-charge-induced
+44.3  ex:field-line-self
+44.4  ex:field-lines-two-conductors
+44.5  ex:hemisphere-force
+44.6  ex:two-shells-charges
+44.7  ex:irodov-orifice-work
+44.8  ex:krotov-tear
+44.9  ex:two-cavities
+44.10 ex:thick-shell-offset
+44.11 ex:thin-shell-outside-charge
+44.12 ex:sphere-rod-force
+44.13 ex:pyramid-frame
+44.14 ex:charge-removed-field
+44.15 ex:halliday-four-sheets
+44.16 ex:shorting-switch-three-plates
+44.17 ex:four-plate-two-switches
+44.18 ex:three-shells-switch
+44.19 ex:earthed-two-shells
+44.20 ex:shell-point-earth
+44.21 ex:pathfinder-mcq-20
+44.22 ex:pathfinder-build-33
+44.23 ex:earthed-plates-faces
+44.24 ex:three-plates-two-earths
+44.25 ex:disc-charge-distribution
+44.26 ex:earthed-conductor-polarity
+44.27 ex:sphere-two-parts-force
+
+## Figures (fig: slugs)
+G1  fig:zero-field-panels
+G2  fig:sphere-in-uniform-field
+G3  fig:cylinder-in-uniform-field
+G4  fig:sheet-charge-layers
+G5  fig:sphere-point-charge
+G6  fig:field-line-self
+G7  fig:field-lines-A-B
+G8  fig:closed-path-abcd
+G9  fig:pillbox-surface
+G10 fig:pressure-patch
+G11 fig:sphere-patch-ds
+G12 fig:cavity-field-lines
+G13 fig:unoccupied-cavity-gauss
+G14 fig:occupied-cavity
+G15 fig:two-shells
+G16 fig:irodov-layer
+G17 fig:shielding-infinite
+G18 fig:solid-to-cavity
+G19 fig:two-cavity-charges
+G20 fig:two-cavity-geometry
+G21 fig:thick-shell-pt
+G22 fig:shell-outside-charge
+G23 fig:sphere-rod
+G24 fig:pyramid-initial
+G25 fig:pyramid-superposition
+G26 fig:superposition-panels
+G27 fig:facing-faces-cuboid
+G28 fig:four-plate-extreme
+G29 fig:four-sheets
+G30 fig:four-sheets-faces
+G31 fig:shorting-three-plates
+G32 fig:shorting-faces
+G33 fig:four-plate-switches
+G34 fig:four-plate-faces-xy
+G35 fig:three-shells-switch
+G36 fig:two-spheres-wire
+G37 fig:curvature-patches
+G38 fig:earth-symbol
+G39 fig:earthed-two-shells
+G40 (skipped — no figure; G41 covers the Example 44.21 solved configuration)
+G41 fig:shell-earth-faces
+G42 fig:spheres-shell-wire
+G43 fig:plates-earth-contradiction
+G44 fig:two-plate-earthed-faces
+G45 fig:three-plate-two-earths
+G46 fig:shell-equatorial-disc
+G47 fig:earthed-irregular-conductor
+G48 fig:sphere-two-segments
+
+## Topics (\topic{})
+Properties of Conductors; All Charge Given to a Conductor Resides on its Surface; Entire Volume of a Conductor is Equipotential Volume; Near the Surface of a Conductor Field Lines are perp to Surface; Field Near Surface of Conductor is sigma/eps0; Electrostatic Pressure at Surface of Conductor is sigma^2/2eps0; Existence Theorem; Uniqueness Theorem; Field in "Unoccupied" Cavity of a Conductor is Zero; Surface Charge Density of "Unoccupied" Cavity is Zero; Surface of "Occupied" Cavity Gets Negative of the Charge Enclosed; Electrostatic Shielding; Linear Superposition of Induced Charges on Neutral Conductors; Superposition for Non-Neutral Conductors; Facing Faces of Charged Infinite (Large) Sheets Get Equal and Opposite Charges; Facing Faces of Cylindrical/Spherical Shells Get Equal and Opposite Charge; Small Radii Patches on an Isolated Conductor Have Higher Charge Densities; Understanding Charge Density Magnitude; Corona Discharge; Lightning Conductor; Earthing; Earthing in a System of Parallel Plates
