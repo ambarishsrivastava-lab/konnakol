@@ -1,0 +1,20 @@
+# Ledger — batch08 (pages 22–24)
+
+| # | source page | example/section | what the page shows | what I typeset | type | confidence |
+|---|---|---|---|---|---|---|
+| 1 | 22 | §15 closing | page opens with the completion of p21's argument: "From (1) & (2): Q₁ = Q₈ = (Q_A+Q_B+Q_C+Q_D)/2. Q.E.D." | as read | OTHER | high |
+| 2 | 22 | Example 44.15 tag | source tag reads "Resnick Halliday (Singhal)" (OCR garble "NESnine HALLIDAYSINGHALI") | titled "Resnick Halliday (Singhal)"; third-party source | THIRD-PARTY | high |
+| 3 | 22 | Example 44.15 statement | four large charged conducting sheets, charges −3, −1, 2, −1 μC, area A = 1 m²; find the eight face charges and E in regions I–IV | as read | OTHER | high |
+| 4 | 22 | Example 44.15, Q₁ = Q₈ | (−3 + −1 + 2 + −1)μC/2 = −3/2 μC; recomputed by hand, consistent | as read | OTHER | high |
+| 5 | 22 | figure G30 face values | face numerals cramped in source; values reconstructed from charge conservation + facing-face rule: 1: −3/2, 2: −3/2, 3: +3/2, 4: −5/2, 5: +5/2, 6: −1/2, 7: +1/2, 8: −3/2. Verified: plate sums −3, −1, +2, −1; facing pairs cancel; and the author's own field equations pin Q₂ = −3/2, Q₄ = −5/2, Q₆ = −1/2, Q₈ = −3/2 | reconstructed values as listed | UNCLEAR-GLYPH | medium |
+| 6 | 22 | Example 44.15, fields | E₁ = Q₂/Aε₀ î = −3/(2ε₀) î, similarly E₂ = −5/(2ε₀), E₃ = −1/(2ε₀), E₄ = −3/(2ε₀), pattern E_i = Q_{2i}/Aε₀; recomputed, consistent | as read | OTHER | high |
+| 7 | 22 | figures G29/G30, regions I–IV | region numerals cramped; placement inferred from the E_i = Q_{2i}/Aε₀ pattern: I–IV are the gaps following faces 2, 4, 6, 8 (gap 1-2, 2-3, 3-4, right of plate 4); the exterior left of plate 1 carries no numeral | regions placed as inferred | FIGURE-vs-TEXT | medium |
+| 8 | 22 | Example 44.15 units | author writes field values as "−3/(2ε₀) μN/C" style; with Q in μC and A = 1 m² this is the author's shorthand (numerically μC/(ε₀·m²)) | kept verbatim as written | UNCLEAR-GLYPH | medium |
+| 9 | 22 | Example 44.16 statement | plate charges read 2Q, −Q, +Q (case of Q/q cramped); the solution's own notation (extreme faces get "Q" each, flow variable "q") supports Q for plate charges | 2Q, −Q, +Q | UNCLEAR-GLYPH | medium |
+| 10 | 23 | Example 44.16 solution | extreme faces Q each (total 2Q conserved); faces Q, Q−q / −(Q−q), −q / q, Q; E₁ = (Q−q)/Aε₀ î, E₂ = −q/Aε₀ î; (Q−q)d − 2qd = 0 ⇒ q = Q/3. Recomputed by hand, fully consistent | as read | OTHER | high |
+| 11 | 23 | Example 44.16 switch | switch S joins plates A and C (solution: "since A & C are now equipotential"; the −Q/3-from-C-to-A electron-flow note kept verbatim) | S drawn between A and C | FIGURE-vs-TEXT | medium |
+| 12 | 23 | Example 44.17 figure | initial charges 2q, −q, q, −2q; separations d, 2d, d; S₁ joins A–C and S₂ joins B–D (consistent with p24's potential-equality equations for A–C and B–D and with the zero-extreme-face condition, total charge zero) | as reconstructed | FIGURE-vs-TEXT | medium |
+| 13 | 24 | Example 44.17 solution | face charges 0, 2q−x / −(2q−x), q−x−y / −(q−x−y), 2q−y / −(2q−y), 0; work equations (1/Aε₀)[(2q−x)d + (q−x−y)2d] = 0 and (1/Aε₀)[(q−x−y)2d + (2q−y)d] = 0; solving gives x = y = 4q/5. Recomputed by hand: subtracting the equations gives x = y, then 4q = 5x — consistent | as read | OTHER | high |
+| 14 | 24 | §16 heading | "16. FACING FACES OF CYLINDRICAL/SPHERICAL SHELLS GET EQUAL AND OPPOSITE CHARGE"; justified via the cavity property | topic heading as read | OTHER | high |
+| 15 | 24 | figure G35 | three concentric shells r, 2r, 3r with q, 2q, 3q; switch S shorting innermost and outermost; x-flow arrow drawn outwards (direction inferred from the solution "3q/2 flows from inner shell to outer shell") | schematic TikZ | REDRAWN-ART | medium |
+| 16 | 22–24 | page inventory | rows 22–24 confirmed against the page images; corrections: p22 first words "From (1) & (2) Q₁ = Q₈ …" (QED continuation); p23 also carries the G33 problem figure; p24 ends "…that of outer shell and we shall use this" (mid-sentence into p25) | pageinventory rows stand with these corrections noted here | OTHER | high |

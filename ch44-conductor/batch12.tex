@@ -1,0 +1,186 @@
+% Not compiled; checked by reading only.
+% === PAGE 34 START ===
+% SRC p34: "a uniformly charged spherical shell" (continuation of Example 44.25)
+a uniformly charged spherical shell. Consider a point P on the imaginary equatorial disc of the uniformly charged spherical shell. Recall the alternative proof of shell theorem. Here the field due to $dA_1$ is cancelled by the field due to $dA_2$.
+
+Now suppose we collapse these areas on to the equatorial plane to respective areas $dA_1'$ and $dA_2'$ respectively. Then the magnitude of their respective fields at P would be
+\[
+E_1' = \frac{Q_1}{d_1^2}, \qquad E_2' = \frac{Q_2}{d_2^2}.
+\]
+
+% SOURCE: page 34, diagram 1
+% GLOBAL ID: G46
+% FIGSPEC G46 | Sphere with a dashed equatorial disc through its centre; point P on the disc; two patches dA1 (upper hemisphere) and dA2 (lower hemisphere) lying on a common line through P, with dashed collapse arrows from both patches down to the equatorial plane (collapsing to dA1' and dA2' near P); vertical polar axis through the sphere; polar angle theta marked between the axis and the line to dA1.
+%   | labels: dA1, dA2 (patches), dA1', dA2' (collapsed areas), P (point on disc), theta (polar angle), R (radius)
+%   | arrows/senses: dashed collapse arrows from dA1 and dA2 towards the equatorial plane
+%   | angles: theta between polar axis and the line to dA1
+%   | contacts/attachments: patches on the sphere surface, disc through the centre
+%   | layout: sphere centre-left, disc dashed, P right of centre | legible: yes
+\begin{center}
+\begin{adjustbox}{max width=0.6\linewidth}
+\begin{tikzpicture}[>=Stealth]
+% AUDIT KEY COORDS: sphere centre (0,0) R=1.6; polar axis (0,-2.0)-(0,2.0); equatorial disc ellipse (0,0) x radius 1.6, y radius 0.5; P at (1.0,0.12); dA1 at (100:1.6); dA2 at (260:1.6) | CLEARANCES: labels >=3pt from curves
+%   | LABELS: dA1 upper left on rim, dA2 lower left on rim, dA1'/dA2' near P on disc, theta near axis, R on radius arrow
+  \draw[bookfg] (0,0) circle (1.6);
+  \draw[dashed,bookfg] (1.6,0) arc (0:180:1.6 and 0.5);
+  \draw[bookfg] (-1.6,0) arc (180:360:1.6 and 0.5);
+  \draw[dashed,muted] (0,-2.0) -- (0,2.0);
+  \fill[bookfg] (1.0,0.12) circle (0.05);
+  \node[above right,font=\scriptsize] at (1.0,0.14) {$P$};
+  \fill[bookfg] (100:1.6) circle (0.06);
+  \node[above left,font=\scriptsize] at (100:1.66) {$dA_1$};
+  \fill[bookfg] (260:1.6) circle (0.06);
+  \node[below left,font=\scriptsize] at (260:1.66) {$dA_2$};
+  \draw[->,dashed,accentwarn] (100:1.6) to[bend left=12] (1.06,0.2);
+  \draw[->,dashed,accentwarn] (260:1.6) to[bend right=12] (0.94,0.02);
+  \node[above,font=\scriptsize] at (1.15,0.3) {$dA_1'$};
+  \node[below,font=\scriptsize] at (0.85,-0.12) {$dA_2'$};
+  \draw[->,muted] (0,0) -- (1.6,0);
+  \node[below,font=\scriptsize] at (0.8,-0.06) {$R$};
+  \draw[bookfg] (0,0) -- (100:1.6);
+  \node[right,font=\scriptsize] at (0.28,1.35) {$\theta$};
+\end{tikzpicture}
+\end{adjustbox}
+\figcaption[fig:shell-equatorial-disc]{Patches $dA_1$ and $dA_2$ of a uniformly charged shell, collinear with P on the equatorial disc, collapsed onto areas $dA_1'$ and $dA_2'$ near P.}
+\end{center}
+
+Now since $\dfrac{Q_1}{r_1^2} = \dfrac{Q_2}{r_2^2}$ (as $\Delta MPM' \sim \Delta NPN'$ gives $\dfrac{d_1^2}{r_1^2} = \dfrac{d_2^2}{r_2^2} = C$),
+\[
+E_1' = \frac{Q_1}{C\,r_1^2}, \qquad E_2' = \frac{Q_2}{C\,r_2^2},
+\qquad\text{i.e.}\qquad
+E_1' = E_2'.
+\]
+Once again these charges would create a cancelling field in the plane of the disc. By a similar logic we can say net field in the plane of the disc would be zero by collapsing all the pairwise cancelling fields of the shell. This collapsing also automatically satisfies the charge conservation.
+
+Now consider a surface patch $dS$ at polar angle $\theta$ and surface area $dS$. This patch collapses to an area $dS\cos\theta$. Similarly its mirror image patch in southern hemisphere will collapse on to the same area $dS\cos\theta$. Thus the required charge density
+\[
+\sigma' = \frac{2\sigma\, dS}{dS\cos\theta} = \frac{2\sigma}{\cos\theta}.
+\]
+% PAGE 34 COMPLETE
+
+% === PAGE 35 START ===
+% SRC p35: "required charge density"
+Now find $\sigma'$, where $\sin\theta = \dfrac{r}{R}$, $dS = R^2\sin\theta\, d\theta\, d\phi$ and $\sigma = \dfrac{Q}{4\pi R^2}$:
+\[
+\sigma' = 2 \times \frac{Q}{4\pi R^2} \times \frac{R}{\sqrt{R^2 - r^2}}
+= \frac{Q}{2\pi R\sqrt{R^2 - r^2}} \quad \textbf{Ans.}
+\]
+
+\examplehead[ex:earthed-conductor-polarity]{Polarity and magnitude of induced charge on an earthed conductor}
+Consider a randomly shaped earthed conductor as shown in the figure.
+\begin{enumerate}
+\item[(a)] Can this conductor have simultaneous positive and negative local charge densities?
+\item[(b)] Can the total induced charge on its surface have a magnitude greater than $Q$?
+\end{enumerate}
+
+\textbf{Solution:}
+\begin{enumerate}
+\item[(a)] If the conductor gets a positive charge density anywhere then let us consider if field lines from it can go anywhere:
+\begin{enumerate}
+\item They can't go to infinity, otherwise the conductor won't be at zero potential w.r.t. infinity.
+\item They can't obviously terminate at $Q$.
+\end{enumerate}
+Thus such field lines can't go anywhere. Simultaneous negative and positive charge density is ruled out. There will be only negative charge density.
+\item[(b)] Recall that the number of field lines emanating/terminating on a charged body is proportional to its charge. If the body has a charge $-q$ such that $q > Q$ then obviously not all field lines terminating on it can be sourced from $Q$. Some of them will have to be sourced from $\infty$. Once again it will lead to a contradiction, because if some field lines from infinity terminate on the conductor then the conductor can't be at zero potential. Thus the induced charge obeys $|{\text{induced}}| \le Q$.
+\end{enumerate}
+
+% SOURCE: page 35, diagram 1
+% GLOBAL ID: G47
+% FIGSPEC G47 | Irregular closed conducting blob (organic outline), earth symbol attached to it through a short wire at its lower right; an external point charge +Q sits up and to the right of the blob; a few field lines run from +Q to the blob surface.
+%   | labels: +Q (external charge), earth symbol
+%   | arrows/senses: field lines from +Q terminating on the blob
+%   | angles: none
+%   | contacts/attachments: earth wire attached at the lower right of the blob
+%   | layout: blob left-centre, +Q upper right, earth below | legible: yes
+\begin{center}
+\begin{adjustbox}{max width=0.45\linewidth}
+\begin{tikzpicture}[>=Stealth]
+% AUDIT KEY COORDS: blob outline through (0,0.9) (0.9,0.6) (1.1,-0.2) (0.5,-1.0) (-0.4,-0.8) (-0.8,0.1) (-0.4,0.85); +Q at (2.4,1.3); wire from (0.85,-0.75) to (1.3,-1.35); earth at (1.3,-1.35) | CLEARANCES: labels >=3pt from outlines
+%   | LABELS: +Q above the external charge, earth symbol below right
+  \draw[fill=tintmath,draw=bookfg] plot [smooth cycle, tension=0.9] coordinates {(0,0.9) (0.9,0.6) (1.1,-0.2) (0.5,-1.0) (-0.4,-0.8) (-0.8,0.1) (-0.4,0.85)};
+  \fill[bookfg] (2.4,1.3) circle (0.07);
+  \node[above,font=\scriptsize] at (2.4,1.42) {$+Q$};
+  \draw[->,muted] (2.28,1.16) to[bend right=10] (1.05,0.45);
+  \draw[->,muted] (2.34,1.12) to[bend right=14] (1.08,0.1);
+  \draw[bookfg] (0.9,-0.85) -- (1.3,-1.35);
+  \draw[bookfg] (1.3,-1.35) -- (1.55,-1.15);
+  \draw[bookfg,thick] (1.1,-1.35) -- (1.5,-1.35);
+  \draw[bookfg,thick] (1.18,-1.47) -- (1.42,-1.47);
+  \draw[bookfg,thick] (1.25,-1.59) -- (1.35,-1.59);
+\end{tikzpicture}
+\end{adjustbox}
+\figcaption[fig:earthed-irregular-conductor]{Earthed irregular conductor with an external $+Q$; all induced charge density on it is of one sign.}
+\end{center}
+% PAGE 35 COMPLETE
+
+% === PAGE 36 START ===
+% SRC p36: "EXAMPLE 200 MORE PUZZLING 150"
+\examplehead[ex:sphere-two-parts-force]{200 More Puzzling 150 --- sphere cut into two insulated parts}
+A solid metallic sphere of radius $R$ is cut by a plane into a smaller and a larger part such that the curved (outer) surface of the smaller part has area $\pi R^2$. The cut faces are given an insulating coating and the parts are reassembled into the sphere. The smaller part is given a charge $+Q$ and the larger part is kept neutral. Find the final charge distribution and the force between the two parts.
+
+\textbf{Solution:} A solid metallic body is as good as a metallic shell with an unoccupied cavity for the purpose of field and charge distribution equivalence. Thus for calculation purposes we may consider the two parts of the sphere as shells in shape of segments of a sphere. Now we know that net field in both cavities must be zero. So we need to guess a charge configuration which makes net field inside both cavities zero, subject to the constraint of charge conservation. If we are able to guess one such configuration, we can be sure that that is the only such configuration because of uniqueness theorem.
+
+Now let us try to guess such a configuration. Consider the configuration shown in the adjacent figure: if the outer surfaces of both shells get the same charge density $\sigma$ and the flat surfaces get equal and opposite uniform charge then using shell theorem it can be readily seen that the zero-field condition is satisfied in both cavities. [Note that charges on flat surfaces are so close together that they produce a net field zero everywhere in space.]
+
+Now our task remains to equalise charge densities of curved portions of the spherical sector surfaces and we are done. Thus
+
+% SOURCE: page 36, diagram 1
+% GLOBAL ID: G48
+% FIGSPEC G48 | Sphere cut by a horizontal plane into a smaller cap (above) and a larger segment (below); the smaller cap carries +Q; the flat cut faces are labelled with equal and opposite uniform charges; both curved surfaces are labelled with the same density sigma; the cut plane is at distance R cos(theta) above the centre with face radius r.
+%   | labels: +Q (smaller cap), sigma (both curved surfaces), +q and -q (flat faces), R (radius), r (face radius)
+%   | arrows/senses: none
+%   | angles: none
+%   | contacts/attachments: flat faces face each other across the cut plane
+%   | layout: sphere centre, cut plane horizontal above centre | legible: yes
+\begin{center}
+\begin{adjustbox}{max width=0.5\linewidth}
+\begin{tikzpicture}[>=Stealth]
+% AUDIT KEY COORDS: sphere centre (0,0) R=1.6; cut plane y=0.8 (face radius r=sqrt(1.6^2-0.8^2)~1.39); cap arc above, large segment arc below; dashed cut line | CLEARANCES: labels >=3pt from arcs
+%   | LABELS: +Q above cap, sigma on left of both arcs, +q/-q beside cut faces, r on dashed face radius
+  \draw[fill=tintmath,draw=bookfg] (0,0) circle (1.6);
+  \draw[dashed,bookfg] (-1.39,0.8) -- (1.39,0.8);
+  \begin{scope}
+    \clip (-1.6,0.8) rectangle (1.6,1.8);
+    \fill[accentnote!30] (0,0) circle (1.6);
+  \end{scope}
+  \draw[bookfg] (-1.39,0.8) -- (1.39,0.8);
+  \node[above,font=\scriptsize] at (0,1.68) {$+Q$};
+  \node[left,font=\scriptsize] at (-1.28,1.25) {$\sigma$};
+  \node[left,font=\scriptsize] at (-1.28,-0.7) {$\sigma$};
+  \node[above,font=\scriptsize] at (0.75,0.86) {$-q$};
+  \node[below,font=\scriptsize] at (0.75,0.74) {$+q$};
+  \draw[->,muted] (0,0) -- (1.6,0);
+  \node[below,font=\scriptsize] at (0.8,-0.06) {$R$};
+  \draw[<->,muted] (0,0.8) -- (1.39,0.8);
+  \node[above,font=\scriptsize] at (0.7,0.82) {$r$};
+\end{tikzpicture}
+\end{adjustbox}
+\figcaption[fig:sphere-two-segments]{The two parts treated as spherical segments: equal density $\sigma$ on both curved surfaces and equal-and-opposite uniform charge on the flat faces.}
+\end{center}
+% PAGE 36 COMPLETE
+
+% === PAGE 37 START ===
+% SRC p37: "Now we know q"
+Now we know $q$ and the entire charge distribution in terms of $q$. Equalising the densities of the curved surfaces:
+\[
+\sigma = \frac{Q-q}{\pi R^2} = \frac{q}{3\pi R^2}
+\quad\Rightarrow\quad
+q = \frac{3Q}{4} \quad \textbf{Ans.}
+\]
+Now solid angle of the smaller cap:
+\[
+\Omega = \frac{\pi R^2}{R^2} = \pi = 2\pi(1-\cos\theta)
+\quad\Rightarrow\quad
+\theta = 60^\circ, \qquad r = R\sin 60^\circ = \frac{\sqrt{3}R}{2}.
+\]
+Now net force on the smaller section can be found using the concept of electrostatic pressure and projected area. Thus the required force:
+\[
+F = \left(\frac{\sigma_2^2}{2\varepsilon_0}\right)\pi r^2 - \left(\frac{\sigma_1^2}{2\varepsilon_0}\right)\pi r^2 \;\; (\hat\imath),
+\qquad
+\sigma_2 = \frac{q}{\pi r^2}, \qquad \sigma_1 = \frac{Q-q}{\pi R^2}.
+\]
+Substituting the values, we get
+\[
+F = \frac{45Q^2}{128\pi\varepsilon_0 R^2} \;\; (\hat\imath) \quad \textbf{Ans.}
+\]
+% PAGE 37 COMPLETE

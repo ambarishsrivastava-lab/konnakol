@@ -1,0 +1,193 @@
+% Not compiled; checked by reading only.
+% === PAGE 31 START ===
+% SRC p31: "Solving for" (continuation of Example 44.22)
+Solving the two equations:
+\[
+x = \frac{Q\,r_2\,(d+r_2)}{d\,(r_1+r_2)+r_2^2}, \qquad
+y = -x, \qquad
+Q-x = \frac{Q\,r_1\,d}{d\,(r_1+r_2)+r_2^2} \quad \textbf{Ans.}
+\]
+This is an accurate solution though does not match pathfinder solution :-)
+
+Now we will try approximations to match the pathfinder answer. Using binomial approximation in
+\[
+k\,\frac{Q-x}{r_1} = k\,\frac{x}{r_2} + \frac{k\,y}{r_2}\left(1-\frac{d}{r_2}\right) \quad (1')
+\]
+and also
+\[
+y = -x \quad (2')
+\]
+Now solving $(1')$ and $(2')$:
+\[
+x = \frac{Q\,r_2^2}{r_1 d + r_2^2}, \qquad
+y = \frac{-Q\,r_2^2}{r_1 d + r_2^2}, \qquad
+Q-x = \frac{Q\,r_1 d}{r_1 d + r_2^2} \quad \textbf{Ans.}
+\]
+
+\topic{Earthing in a System of Parallel Plates}
+
+A system of charged parallel plates treated as infinite in general leads to a contradiction. For instance consider the system of parallel plates as shown in the figure. If the plate B is earthed, work done in bringing a unit charge from infinity to this plate must be zero. Now if outer surface of plate A (treated infinite) has any charge then it will create a finite field all the way up to infinity and causing an infinite potential of plate A. Now work done in going from plate A to B is finite, thus plate B will also have to be at infinite potential.
+
+The other possibility is to assume a zero charge on outer surface of A. In that case work done from infinity to plate A is zero, however still some work will be done from A to B, thus once again not making potential of B to be zero. Though still an improvement because
+
+% SOURCE: page 31, diagram 1
+% GLOBAL ID: G43
+% FIGSPEC G43 | Two large parallel vertical plates A and B, small gap between them; an earth symbol attached to plate B through a short wire with a switch. No charge labels anywhere (the contradiction is about whichever charge is placed).
+%   | labels: A (left plate), B (right plate), earth symbol
+%   | arrows/senses: none
+%   | angles: none
+%   | contacts/attachments: earth wire attached at the bottom of plate B
+%   | layout: plates side by side, earth below B | legible: yes
+\begin{center}
+\begin{adjustbox}{max width=0.4\linewidth}
+\begin{tikzpicture}[>=Stealth]
+% AUDIT KEY COORDS: A at x=0 (y from -1.8 to 1.8), B at x=0.7 (y from -1.8 to 1.8); wire from (0.7,-1.8) to (0.7,-2.3); earth at (0.7,-2.3) | CLEARANCES: labels >=3pt from plates
+%   | LABELS: A left of plate A, B right of plate B, earth symbol below B
+  \draw[bookfg,very thick] (0,1.8) -- (0,-1.8);
+  \draw[bookfg,very thick] (0.7,1.8) -- (0.7,-1.8);
+  \node[left,font=\scriptsize] at (-0.1,1.6) {$A$};
+  \node[right,font=\scriptsize] at (0.8,1.6) {$B$};
+  \draw[bookfg] (0.7,-1.8) -- (0.7,-2.3);
+  \draw[bookfg] (0.7,-2.3) -- (0.95,-2.1);
+  \draw[bookfg,thick] (0.5,-2.3) -- (0.9,-2.3);
+  \draw[bookfg,thick] (0.58,-2.42) -- (0.82,-2.42);
+  \draw[bookfg,thick] (0.65,-2.54) -- (0.75,-2.54);
+\end{tikzpicture}
+\end{adjustbox}
+\figcaption[fig:plates-earth-contradiction]{Two parallel plates with B earthed: whichever charge is assumed on the outer surface of A, plate B fails to reach zero potential.}
+\end{center}
+% PAGE 31 COMPLETE
+
+% === PAGE 32 START ===
+% SRC p32: "taking finite charges on outer surface"
+taking finite charges on outer surface lead to infinite potential of earthed plate). The main reason for this contradiction is the modelling of finite plates, no matter how so large, as infinite plates. In practice any finite plate can't give a constant field all the way to infinity and therefore must have a finite potential w.r.t. infinity.
+
+In practice the outer surface of A will acquire some little amount of charge such that the work done from infinity to the outer surface of A is exactly negative of work done in going from inner surface of A to B. Now since comparatively very small charge on outer surface of A will do the job satisfying zero potential at B, thus for practical purposes we assume this charge to be zero.
+
+Now we can state our practical problem solving rule as follows:
+
+\textbf{Practical rule:} In a system of parallel plates if any of the plates is earthed the extreme surfaces of the system will have zero charges (to maintain finite potential) and hence net charge of the system will also be zero (facing faces anyway add up to zero).
+
+\examplehead[ex:earthed-plates-faces]{Two plates with one earthed}
+Find charges appearing on each of the faces 1, 2, 3 and 4 after the earthing switch is closed.
+
+\textbf{Solution:} As discussed in the previous section, extreme faces must get a zero charge upon earthing:
+\[
+Q_1 = 0, \qquad Q_4 = 0.
+\]
+Now remaining charges can be found by charge conservation and using the fact that facing faces get equal and opposite charges:
+\[
+Q_2 + Q_3 = Q + (-Q) = 0, \qquad Q_2 = -Q_3.
+\]
+Thus
+\[
+Q_1 = 0, \qquad Q_2 = +Q, \qquad Q_3 = -Q, \qquad Q_4 = 0 \quad \textbf{Ans.}
+\]
+The appearing charges are shown in the adjacent figure.
+
+% SOURCE: page 32, diagram 2 (solved configuration)
+% GLOBAL ID: G44
+% FIGSPEC G44 | Two parallel vertical plates A and B with faces numbered 1-4 (1 and 2 on A, 3 and 4 on B); face charges after earthing written beside the faces: 1 -> 0, 2 -> +Q, 3 -> -Q, 4 -> 0; earthing switch on plate A with earth symbol below.
+%   | labels: 0 (face 1), +Q (face 2), -Q (face 3), 0 (face 4), face numbers 1-4, earth symbol
+%   | arrows/senses: none
+%   | angles: none
+%   | contacts/attachments: earth wire at bottom of plate A
+%   | layout: plates side by side, charges beside faces, earth below A | legible: yes
+\begin{center}
+\begin{adjustbox}{max width=0.45\linewidth}
+\begin{tikzpicture}[>=Stealth]
+% AUDIT KEY COORDS: plate A at x=0, plate B at x=1.4, y from -1.6 to 1.6; charge labels at x=-0.75/0.35 and 1.05/2.15; wire from (0,-1.6) to (0,-2.4); earth at (0,-2.4) | CLEARANCES: labels >=3pt from plates
+%   | LABELS: 0/+Q left of plate A, -Q/0 right of plate B, face numbers on plates, earth below A
+  \draw[bookfg,very thick] (0,1.6) -- (0,-1.6);
+  \draw[bookfg,very thick] (1.4,1.6) -- (1.4,-1.6);
+  \node[left,font=\scriptsize] at (-0.55,0.9) {$0$};
+  \node[right,font=\scriptsize] at (0.1,0.9) {$+Q$};
+  \node[left,font=\scriptsize] at (1.3,0.9) {$-Q$};
+  \node[right,font=\scriptsize] at (1.95,0.9) {$0$};
+  \node[above,font=\scriptsize] at (0,1.66) {$1\;\;2$};
+  \node[above,font=\scriptsize] at (1.4,1.66) {$3\;\;4$};
+  \draw[bookfg] (0,-1.6) -- (0,-2.4);
+  \draw[bookfg] (0,-2.4) -- (0.25,-2.2);
+  \draw[bookfg,thick] (-0.2,-2.4) -- (0.2,-2.4);
+  \draw[bookfg,thick] (-0.12,-2.52) -- (0.12,-2.52);
+  \draw[bookfg,thick] (-0.05,-2.64) -- (0.05,-2.64);
+\end{tikzpicture}
+\end{adjustbox}
+\figcaption[fig:two-plate-earthed-faces]{Plates with faces $1$--$4$ and the earthing switch on A; after closing, $Q_1 = 0$, $Q_2 = +Q$, $Q_3 = -Q$, $Q_4 = 0$.}
+\end{center}
+% PAGE 32 COMPLETE
+
+% === PAGE 33 START ===
+% SRC p33: "Example Find the final charges on each face"
+\examplehead[ex:three-plates-two-earths]{Three plates with two earths}
+Find the final charges on each face 1, 2, $\dots$ and 6 after both earth switches are closed; also find the charge flown through each switch.
+
+% SOURCE: page 33, diagram 1
+% GLOBAL ID: G45
+% FIGSPEC G45 | Three parallel vertical plates A, B, C with faces numbered 1-6 (1,2 on A; 3,4 on B; 5,6 on C); plate B labelled Q; switches S1 (from plate A) and S2 (from plate C) run down to earth symbols; gaps d1 (A-B) and d2 (B-C) marked above the plates.
+%   | labels: 1-6 (face numbers), Q (plate B), S1, S2 (switches), d1, d2 (gaps), earth symbols
+%   | arrows/senses: none
+%   | angles: none
+%   | contacts/attachments: S1 wire at the bottom of plate A, S2 wire at the bottom of plate C
+%   | layout: three plates side by side, switches below, gap labels above | legible: yes
+\begin{center}
+\begin{adjustbox}{max width=0.55\linewidth}
+\begin{tikzpicture}[>=Stealth]
+% AUDIT KEY COORDS: plates A/B/C at x=0, 1.2, 2.4 (y from -1.6 to 1.6); face numbers 1-6 beside plates; S1 wire down from A, S2 wire down from C; d1 between A and B, d2 between B and C | CLEARANCES: labels >=3pt from plates
+%   | LABELS: 1-6 beside faces, Q on plate B, S1 and S2 at switches, d1 and d2 in gaps, earth symbols below
+  \draw[bookfg,very thick] (0,1.6) -- (0,-1.6);
+  \draw[bookfg,very thick] (1.2,1.6) -- (1.2,-1.6);
+  \draw[bookfg,very thick] (2.4,1.6) -- (2.4,-1.6);
+  \node[font=\scriptsize] at (-0.22,1.3) {$1$};
+  \node[font=\scriptsize] at (0.22,1.3) {$2$};
+  \node[font=\scriptsize] at (0.98,1.3) {$3$};
+  \node[font=\scriptsize] at (1.42,1.3) {$4$};
+  \node[font=\scriptsize] at (2.18,1.3) {$5$};
+  \node[font=\scriptsize] at (2.62,1.3) {$6$};
+  \node[above,font=\scriptsize] at (1.2,1.66) {$Q$};
+  \draw[bookfg] (0,-1.6) -- (0,-2.2);
+  \node[left,font=\scriptsize] at (-0.05,-1.95) {$S_1$};
+  \draw[bookfg] (2.4,-1.6) -- (2.4,-2.2);
+  \node[right,font=\scriptsize] at (2.45,-1.95) {$S_2$};
+  \draw[<->,muted] (0,1.95) -- (1.2,1.95);
+  \node[above,font=\scriptsize] at (0.6,1.98) {$d_1$};
+  \draw[<->,muted] (1.2,1.95) -- (2.4,1.95);
+  \node[above,font=\scriptsize] at (1.8,1.98) {$d_2$};
+  \draw[bookfg,thick] (-0.2,-2.2) -- (0.2,-2.2);
+  \draw[bookfg,thick] (-0.12,-2.32) -- (0.12,-2.32);
+  \draw[bookfg,thick] (2.2,-2.2) -- (2.6,-2.2);
+  \draw[bookfg,thick] (2.28,-2.32) -- (2.52,-2.32);
+\end{tikzpicture}
+\end{adjustbox}
+\figcaption[fig:three-plate-two-earths]{Three parallel plates; B carries $Q$, plates A and C are earthed through switches $S_1$ and $S_2$; gaps $d_1$ and $d_2$.}
+\end{center}
+
+\textbf{Solution:} Extreme faces must each get a zero charge as discussed earlier. Now we shall use the fact that facing faces get equal and opposite charges, and also the fact that earthed plates have the same potential (work done in going from one earthed plate to the other must be zero). Refer to the adjacent figure. Thus the face charges are
+\[
+0, \quad x, \quad -x, \quad Q+x, \quad -(Q+x), \quad 0.
+\]
+Equating potentials of the earthed plates A and C:
+\[
+\frac{1}{A\varepsilon_0}\left[\,x\,d_1 + (Q+x)\,d_2\right] = 0
+\quad\Rightarrow\quad
+x = \frac{-Q\,d_2}{d_1+d_2}, \qquad Q+x = \frac{Q\,d_1}{d_1+d_2}.
+\]
+Now charge flown through $S_1$ is
+\[
+x = \frac{-Q\,d_2}{d_1+d_2} \quad \textbf{Ans.}
+\]
+and charge flown through $S_2$ is
+\[
+Q+x = \frac{Q\,d_1}{d_1+d_2} \quad \textbf{Ans.}
+\]
+
+\examplehead[ex:disc-charge-distribution]{200 More Puzzling 148 --- charge distribution on a thin disc}
+A thin metal disc of radius $R$ carries a total charge $Q$. Find the surface charge density distribution on the disc.
+
+\textbf{Solution:} This problem is quite tricky. Here the mathematical conditions that we need to satisfy are
+\begin{enumerate}
+\item $\displaystyle\int \sigma\, dS = Q$
+\item Field should be zero everywhere in the plane of the disc.
+\end{enumerate}
+It turns out that both the conditions can be satisfied by relating the problem to the field of
+% PAGE 33 COMPLETE

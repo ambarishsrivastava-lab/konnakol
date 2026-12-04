@@ -1,0 +1,175 @@
+% Not compiled; checked by reading only.
+% === PAGE 16 START ===
+% SRC p16: "Example Consider a thinkneutral conducting shell"
+\examplehead[ex:thick-shell-offset]{Thick shell with an off-centre charge in the cavity}
+Consider a thick neutral conducting shell with inner radius $R$ and outer radius $2R$. A point charge $q$ is kept at a distance $R/2$ from the centre. $P$ and $T$ are points just inside the cavity surface, collinear with centre C and the point charge. Find (a) potential at point P; (b) potential at point C; (c) contribution of cavity surface charges to potential of P; (d) find field due to cavity surface charge at a point in metal matrix very close to point T.
+
+% SOURCE: page 16, diagram 1
+% GLOBAL ID: G21
+% FIGSPEC G21 | A thick conducting shell drawn as two concentric circles (inner radius R, outer radius 2R) centred at C. The point charge q sits on the horizontal axis at R/2 to the right of C. P is just inside the cavity surface to the right of q and T just inside the cavity surface on the far left, all collinear. Induced minus charges sit on the cavity surface near the charge and plus charges on the outer surface.
+%   | labels: C (centre), q (at the point charge), R/2 (distance C to q), R (inner radius), 2R (outer radius), P (right cavity surface), T (left cavity surface), - (cavity wall near P), + (outer surface)
+%   | arrows/senses: radius/distance arrows only (C to q labelled R/2; C to inner rim at 150 deg labelled R)
+%   | angles: none
+%   | contacts/attachments: P and T sit on the cavity wall; q inside the cavity
+%   | layout: all labelled points on the horizontal axis | legible: yes
+\begin{center}
+\begin{adjustbox}{max width=0.5\linewidth}
+\begin{tikzpicture}[>=Stealth]
+% AUDIT KEY COORDS: C=(0,0), inner r=1, outer r=2, q=(0.5,0), P=(1,0), T=(-1,0) | CLEARANCES: labels >=3pt from walls
+%   | LABELS: C (below centre, haloed), q (above charge), R/2 (below C-q arrow), R (radius arrow at 150deg), 2R (text near outer rim at 210deg), P (above P), T (below T), - (cavity wall x2), + (outer surface x2) | INVARIANT RELAXED: no dimension arrow drawn to the outer rim (it would cross the metal); 2R given as a text label
+  \begin{scope}[on background layer]
+    \fill[tintmath,even odd rule] (0,0) circle (2) circle (1);
+    \draw[bookfg] (0,0) circle (1);
+    \draw[bookfg] (0,0) circle (2);
+  \end{scope}
+  \fill[bookfg] (0.5,0) circle (0.06);
+  \node[above,font=\scriptsize] at (0.5,0.08) {$q$};
+  \fill[bookfg] (1,0) circle (0.045);
+  \node[above,font=\scriptsize] at (1,0.08) {$P$};
+  \fill[bookfg] (-1,0) circle (0.045);
+  \node[below,font=\scriptsize] at (-1,-0.08) {$T$};
+  \draw[->,muted] (0,0) -- (0.5,0);
+  \node[below,font=\scriptsize] at (0.25,-0.04) {$R/2$};
+  \draw[->,muted] (0,0) -- (150:1);
+  \node[above left,font=\scriptsize] at (150:0.8) {$R$};
+  \node[below left,font=\scriptsize] at (210:2) {$2R$};
+  \tlbg[below,font=\scriptsize]{0,-0.1}{$C$}
+  \node[font=\scriptsize] at (0.9,0.28) {$-$};
+  \node[font=\scriptsize] at (0.9,-0.3) {$-$};
+  \node[font=\scriptsize] at (1.55,1.6) {$+$};
+  \node[font=\scriptsize] at (-1.9,-1.2) {$+$};
+\end{tikzpicture}
+\end{adjustbox}
+\figcaption[fig:thick-shell-pt]{Thick neutral shell (inner radius $R$, outer $2R$) with charge $q$ at $R/2$ from the centre C.}
+\end{center}
+
+\textbf{Solution:} Consider the charge distribution as shown in the adjacent figure. Note that charge on outer surface is uniformly distributed. Now metal is equipotential $\Rightarrow$ potential at P must be same as potential of outer surface, thus:
+
+\textbf{(a)}\quad $V_P = \dfrac{kq}{2R}$. \textbf{Ans.}
+
+\textbf{(b)} Potential at C can be found by superposition. Note that cavity surface charges are all equidistant from C, then their contribution to potential of C is simply $-kq/R$. Now by superposition:
+\[
+V_C = \frac{kq}{R/2} - \frac{kq}{R} + \frac{kq}{2R} = \frac{3kq}{2R}. \quad\textbf{Ans.}
+\]
+
+\textbf{(c)} Total potential at P is known. Now to find contribution of cavity surface charges we can subtract the contributions of point charge and outer surface charges, thus:
+\[
+V_{\text{cs}} = \frac{kq}{2R} - \frac{kq}{2R} - \frac{kq}{R/2} = -\frac{2kq}{R}.
+\]
+% PAGE 16 COMPLETE
+
+% === PAGE 17 START ===
+% SRC p17: "Alternatively we could say that the"
+Alternatively we could say that the cavity volume charge and cavity surface charges create a net zero potential everywhere at cavity surface and beyond, i.e.\ potential contribution of cavity surface charge must be $-$ve of contribution due to point charge. Thus
+\[
+V_{\text{cavity surface}} = -\left(\frac{kq}{R/2}\right) = -\frac{2kq}{R}.
+\]
+
+\textbf{(d)} In metal matrix near point T, field due to cavity surface must exactly cancel the field due to the point charge. Thus
+\[
+E = \frac{kq}{(3R/2)^2} = \frac{4}{9}\frac{kq}{R^2}. \quad\textbf{Ans.}
+\]
+
+% SRC p17: "Example Athin conducting shell has"
+\examplehead[ex:thin-shell-outside-charge]{Thin shell with an outside point charge}
+A thin conducting shell has a total charge $Q$. Another point charge $Q$ is placed outside it as shown in the figure. Find (a) potential at A due to point charge at p; (b) total potential at point A; (c) potential at A due to surface charges.
+
+% SOURCE: page 17, diagram 1
+% GLOBAL ID: G22
+% FIGSPEC G22 | A thin conducting shell (radius R) centred at C with total charge Q; a point charge +Q sits outside at p, at distance 2R from C. Point A lies inside the shell at distance R/2 from C on the side opposite to p (so that p is 2.5R from A, as used in the solution).
+%   | labels: C (centre), A (inside, R/2 from C away from p), p (outside point charge), +Q (at p), R (shell radius), R/2 (distance C to A), 2R (distance C to p)
+%   | arrows/senses: distance arrows C to A (labelled R/2) and C to p (labelled 2R)
+%   | angles: none
+%   | contacts/attachments: A and C are interior points; p is outside
+%   | layout: C, A, p collinear with A on the far side | legible: yes (A position reconciled with the solution values)
+\begin{center}
+\begin{adjustbox}{max width=0.5\linewidth}
+\begin{tikzpicture}[>=Stealth]
+% AUDIT KEY COORDS: C=(0,0), shell r=1.2 (R), A=(-0.6,0), p=(3.4,0) | CLEARANCES: labels >=3pt from lines
+%   | LABELS: C (below centre), A (above A), p (below p), +Q (above p), R (radius arrow at 135deg), R/2 (below C-A arrow), 2R (above C-p line) | INVARIANT RELAXED: the C-to-p distance line is dashed where it crosses the shell metal
+  \begin{scope}[on background layer]
+    \fill[tintmath,even odd rule] (0,0) circle (1.2) circle (1.1);
+  \end{scope}
+  \draw[bookfg] (0,0) circle (1.2);
+  \draw[->,muted] (0,0) -- (-0.6,0);
+  \node[below,font=\scriptsize] at (-0.3,-0.04) {$R/2$};
+  \draw[dashed,muted] (0,0) -- (3.4,0);
+  \node[above,font=\scriptsize] at (2.2,0.04) {$2R$};
+  \draw[->,muted] (0,0) -- (135:1.2);
+  \node[above left,font=\scriptsize] at (135:1.0) {$R$};
+  \fill[bookfg] (-0.6,0) circle (0.045);
+  \node[above,font=\scriptsize] at (-0.6,0.08) {$A$};
+  \fill[bookfg] (3.4,0) circle (0.06);
+  \node[below,font=\scriptsize] at (3.4,-0.1) {$p$};
+  \node[above,font=\scriptsize] at (3.4,0.1) {$+Q$};
+  \tlbg[below,font=\scriptsize]{0,-0.1}{$C$}
+\end{tikzpicture}
+\end{adjustbox}
+\figcaption[fig:shell-outside-charge]{Charged thin shell (total charge $Q$) with an outside point charge $+Q$ at $2R$ from the centre.}
+\end{center}
+
+\textbf{Solution:} (a) Potential at A due to point charge Q:
+\[
+V = \frac{kQ}{2.5R} = \frac{2kQ}{5R}.
+\]
+
+(b) Potential at A must be same as potential at C ($\Rightarrow$ field in the cavity is zero $\Rightarrow$ no work is done in going from C to A):
+\[
+V_A = V_C = \frac{kQ}{R} + \frac{kQ}{2R} = \frac{3kQ}{2R}
+\]
+($\Rightarrow$ surface charges are equidistant from C).
+
+(c) Potential contribution at A due to surface charges:
+\[
+V = \frac{3kQ}{2R} - \frac{2kQ}{5R} = \frac{11}{10}\frac{kQ}{R}.
+\]
+
+% SRC p17: "13 Linear SuperpositionOF INDUIED CHARGES"
+\topic{Linear Superposition of Induced Charges on Neutral Conductors}
+
+Let $\sigma_1$ be the induced surface charge function on a neutral conductor corresponding to a surrounding volume distribution $\rho_1$ and let $\sigma_2$ be the surface distribution on the conductor corresponding to a surrounding distribution of $\rho_2$. Then if surrounding charge
+% PAGE 17 COMPLETE
+
+% === PAGE 18 START ===
+% SRC p18: "distribution were to be made XP up"
+distribution were to be made $x\rho_1 + y\rho_2$ then the corresponding surface distribution will be $x\sigma_1 + y\sigma_2$.
+
+% SRC p18: "Example Force of attrition between"
+\examplehead[ex:sphere-rod-force]{Doubling the charge of a sphere facing a rod}
+Force of attraction between a neutral charged metallic sphere having a charge $Q$ and a metallic rod is $F$. Find the force of attraction if instead of $Q$ the metallic sphere were given a charge $2Q$.
+
+% SOURCE: page 18, diagram 1
+% GLOBAL ID: G23
+% FIGSPEC G23 | A metallic rod (neutral) on the left and a charged metallic sphere (+Q) on the right; a force arrow labelled F runs from the sphere toward the rod (pointing LEFT).
+%   | labels: +Q (above the sphere), F (above the force arrow)
+%   | arrows/senses: force arrow tail near the sphere head at the rod, points LEFT (sphere toward rod)
+%   | angles: none
+%   | contacts/attachments: the arrow head reaches the rod surface
+%   | layout: rod left, sphere right | legible: yes
+\begin{center}
+\begin{adjustbox}{max width=0.45\linewidth}
+\begin{tikzpicture}[>=Stealth]
+% AUDIT KEY COORDS: rod=(-2.3,-0.35) to (-0.7,0.35) rounded; sphere centre (1.3,0) r=0.8; arrow (0.35,0) to (-0.55,0) | CLEARANCES: F label 3pt above arrow
+%   | LABELS: +Q (above sphere), F (above arrow) | INVARIANT RELAXED: none
+  \begin{scope}[on background layer]
+    \draw[fill=tintmath,draw=bookfg,rounded corners=3pt] (-2.3,-0.35) rectangle (-0.7,0.35);
+    \draw[fill=tintnote,draw=bookfg] (1.3,0) circle (0.8);
+  \end{scope}
+  \node[above,font=\scriptsize] at (1.3,0.82) {$+Q$};
+  \draw[->,accentwarn,very thick] (0.35,0) -- (-0.55,0);
+  \node[above,font=\scriptsize] at (-0.1,0.06) {$F$};
+\end{tikzpicture}
+\end{adjustbox}
+\figcaption[fig:sphere-rod]{A charged sphere ($+Q$) facing a neutral metallic rod; attraction force $F$.}
+\end{center}
+
+\textbf{Solution:} Let $\sigma_s$ be the charge distribution function of the sphere and $\sigma_r$ be the charge distribution function of the rod, then $\sigma_s$ \& $\sigma_r$ together produce a zero field in the rod as well as the sphere. Also for the sphere $\int \sigma_s\, dS = Q$. Now when total charge on the sphere is $2Q$, we can easily see that making the charge density functions double on both objects satisfies simultaneously total charges and zero field conditions, thus for the sphere $\sigma_s' = 2\sigma_s$ and for rod $\sigma_r' = 2\sigma_r$. From uniqueness we know that this is the only possibility. Now since every patch has double the initial charge, net force must become four times (force is proportional to product of the two charges),
+\[
+\text{i.e.}\quad F' = 4F.
+\]
+
+% SRC p18: "14 SUPERPOSITION For Non NEUTRAL CONDUCTORS"
+\topic{Superposition for Non-Neutral Conductors}
+
+Let $\sigma_0$ be the charge density function on an isolated conductor (away from all fields of the universe), further let $\sigma_1$ be the surface distribution on its surface if it were neutral and surrounding density were $\rho_1$, and let $\sigma_2$ be the surface distribution on it if it were neutral and surrounding density were $\rho_2$. Then if the conductor were subjected to a surrounding distribution of type
+% PAGE 18 COMPLETE

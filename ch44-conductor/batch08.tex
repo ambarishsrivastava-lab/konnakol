@@ -1,0 +1,335 @@
+% Not compiled; checked by reading only.
+% === PAGE 22 START ===
+% SRC p22: "From (1) & (2) Q1 = Q8"
+From (1) \& (2):
+\[
+Q_1 = Q_8 = \frac{Q_A + Q_B + Q_C + Q_D}{2}. \quad \text{Q.E.D.}
+\]
+
+\examplehead[ex:halliday-four-sheets]{Resnick Halliday (Singhal)}
+Four large charged conducting sheets kept parallel to each other. Find the charge on each of the eight faces and electric field in region I, II, III, IV as shown in the figures below. (Area of each plate is $A = 1\,\mathrm{m}^2$)
+
+% SOURCE: page 22, diagram 1
+% GLOBAL ID: G29
+% FIGSPEC G29 | Four large parallel conducting sheets drawn as narrow vertical slabs with net charges -3 microC, -1 microC, +2 microC, -1 microC written above them. Field regions I, II, III, IV are marked in the gaps following faces 2, 4, 6 and 8 (i.e. gap 1-2, gap 2-3, gap 3-4 and the space right of the last sheet).
+%   | labels: -3 uC, -1 uC, 2 uC, -1 uC (above the sheets), I II III IV (region marks)
+%   | arrows/senses: none
+%   | angles: none
+%   | contacts/attachments: none
+%   | layout: four sheets left to right, region numerals at mid height | legible: yes (region placement cramped; see ledger)
+\begin{center}
+\begin{adjustbox}{max width=0.7\linewidth}
+\begin{tikzpicture}[>=Stealth]
+% AUDIT KEY COORDS: sheets at x=0,1.5,3.0,4.5 (width 0.16, height 2.2); regions I(0.75,0.9) II(2.25,0.9) III(3.75,0.9) IV(5.25,0.9) | CLEARANCES: labels >=3pt from walls
+%   | LABELS: charge labels above sheets, region numerals I-IV in the gaps/right space
+  \draw[fill=tintmath,draw=bookfg] (-0.08,-1.1) rectangle (0.08,1.1);
+  \draw[fill=tintmath,draw=bookfg] (1.42,-1.1) rectangle (1.58,1.1);
+  \draw[fill=tintmath,draw=bookfg] (2.92,-1.1) rectangle (3.08,1.1);
+  \draw[fill=tintmath,draw=bookfg] (4.42,-1.1) rectangle (4.58,1.1);
+  \node[above,font=\scriptsize] at (0,1.18) {$-3\,\mu\mathrm{C}$};
+  \node[above,font=\scriptsize] at (1.5,1.18) {$-1\,\mu\mathrm{C}$};
+  \node[above,font=\scriptsize] at (3.0,1.18) {$2\,\mu\mathrm{C}$};
+  \node[above,font=\scriptsize] at (4.5,1.18) {$-1\,\mu\mathrm{C}$};
+  \node[font=\scriptsize] at (0.75,0.9) {I};
+  \node[font=\scriptsize] at (2.25,0.9) {II};
+  \node[font=\scriptsize] at (3.75,0.9) {III};
+  \node[font=\scriptsize] at (5.25,0.9) {IV};
+\end{tikzpicture}
+\end{adjustbox}
+\figcaption[fig:four-sheets]{Four charged sheets ($-3$, $-1$, $+2$, $-1\,\mu\mathrm{C}$); field regions I--IV.}
+\end{center}
+
+\textbf{Solution:} According to the theory in the previous section,
+\[
+Q_1 = Q_8 = \frac{(-3 + -1 + 2 + -1)\,\mu\mathrm{C}}{2} = -\frac{3}{2}\,\mu\mathrm{C}.
+\]
+Now charges on each plate can be found by charge conservation, and using the fact that facing faces will get equal and opposite charges. (Refer to the adjacent figure.)
+
+% SOURCE: page 22, diagram 2
+% GLOBAL ID: G30
+% FIGSPEC G30 | The same four sheets drawn wider, each face numbered 1 to 8 with its charge in microC written beside it: face 1: -3/2, face 2: -3/2, face 3: +3/2, face 4: -5/2, face 5: +5/2, face 6: -1/2, face 7: +1/2, face 8: -3/2. Region numerals I-IV repeated in the gaps.
+%   | labels: face numbers 1..8, face charges (haloed), region numerals I-IV
+%   | arrows/senses: none
+%   | angles: none
+%   | contacts/attachments: none
+%   | layout: four wide sheets, charges beside faces | legible: cramped (values reconstructed; see ledger)
+\begin{center}
+\begin{adjustbox}{max width=0.85\linewidth}
+\begin{tikzpicture}[>=Stealth]
+% AUDIT KEY COORDS: sheets at x=0,1.7,3.4,5.1 (width 0.4, height 2.2); face labels at x+-0.42; regions I(0.85,-0.85) II(2.55,-0.85) III(4.25,-0.85) IV(5.95,-0.85) | CLEARANCES: labels >=3pt from walls
+%   | LABELS: face number (upper) and face charge (lower) beside each face; regions I-IV below
+  \draw[fill=tintmath,draw=bookfg] (-0.2,-1.1) rectangle (0.2,1.1);
+  \draw[fill=tintmath,draw=bookfg] (1.5,-1.1) rectangle (1.9,1.1);
+  \draw[fill=tintmath,draw=bookfg] (3.2,-1.1) rectangle (3.6,1.1);
+  \draw[fill=tintmath,draw=bookfg] (4.9,-1.1) rectangle (5.3,1.1);
+  \node[font=\scriptsize] at (-0.42,0.85) {$1$};
+  \node[font=\scriptsize] at (0.42,0.85) {$2$};
+  \node[font=\scriptsize] at (1.28,0.85) {$3$};
+  \node[font=\scriptsize] at (2.12,0.85) {$4$};
+  \node[font=\scriptsize] at (2.98,0.85) {$5$};
+  \node[font=\scriptsize] at (3.82,0.85) {$6$};
+  \node[font=\scriptsize] at (4.68,0.85) {$7$};
+  \node[font=\scriptsize] at (5.52,0.85) {$8$};
+  \tlbg[font=\scriptsize]{-0.42,0.25}{$-\tfrac{3}{2}$}
+  \tlbg[font=\scriptsize]{0.42,0.25}{$-\tfrac{3}{2}$}
+  \tlbg[font=\scriptsize]{1.28,0.25}{$+\tfrac{3}{2}$}
+  \tlbg[font=\scriptsize]{2.12,0.25}{$-\tfrac{5}{2}$}
+  \tlbg[font=\scriptsize]{2.98,0.25}{$+\tfrac{5}{2}$}
+  \tlbg[font=\scriptsize]{3.82,0.25}{$-\tfrac{1}{2}$}
+  \tlbg[font=\scriptsize]{4.68,0.25}{$+\tfrac{1}{2}$}
+  \tlbg[font=\scriptsize]{5.52,0.25}{$-\tfrac{3}{2}$}
+  \node[font=\scriptsize] at (0.85,-0.85) {I};
+  \node[font=\scriptsize] at (2.55,-0.85) {II};
+  \node[font=\scriptsize] at (4.25,-0.85) {III};
+  \node[font=\scriptsize] at (5.95,-0.85) {IV};
+\end{tikzpicture}
+\end{adjustbox}
+\figcaption[fig:four-sheets-faces]{Solved face charges (in $\mu\mathrm{C}$): facing pairs cancel and each plate keeps its net charge.}
+\end{center}
+
+Now field in each region can be found using the fact that near a conductor field is given by $E = \sigma/\varepsilon_0$ where $\sigma$ is the local charge density. Thus
+\[
+\vec{E}_1 = \frac{Q_2}{A\varepsilon_0}\,\hat{i} = -\frac{3}{2\varepsilon_0}\,\mu\mathrm{N/C}\;\hat{i}
+\]
+Similarly $\vec{E}_2 = -\dfrac{5}{2\varepsilon_0}\,\mu\mathrm{N/C}\;\hat{i}$, $\vec{E}_3 = -\dfrac{1}{2\varepsilon_0}\,\mu\mathrm{N/C}\;\hat{i}$, $\vec{E}_4 = -\dfrac{3}{2\varepsilon_0}\,\mu\mathrm{N/C}\;\hat{i}$.
+
+\examplehead[ex:shorting-switch-three-plates]{System of parallel plates with shorting switches}
+Three plates A, B and C are given charges as shown in the figure. Separation between A \& B is $d$ and that between B \& C is $2d$. How much charge flows through the switch S after it is closed?
+
+% SOURCE: page 22, diagram 3
+% GLOBAL ID: G31
+% FIGSPEC G31 | Three vertical plates A, B, C with net charges 2Q, -Q, +Q written above them. Separation A-B is d and B-C is 2d. A switch wire runs from the bottom of A down, across below the plates, and up to the bottom of C, with an open switch symbol S in the horizontal run.
+%   | labels: 2Q, -Q, +Q (above plates), A, B, C (below plates), d, 2d (separations), S (switch)
+%   | arrows/senses: none
+%   | angles: none
+%   | contacts/attachments: switch wire joins plates A and C
+%   | layout: plates left to right, switch wire below | legible: yes
+\begin{center}
+\begin{adjustbox}{max width=0.55\linewidth}
+\begin{tikzpicture}[>=Stealth]
+% AUDIT KEY COORDS: plates at x=0,1.1,3.3 (width 0.18, height 2.0); wire y=-1.7; switch gap at x=1.75..2.25 | CLEARANCES: labels >=3pt from walls
+%   | LABELS: 2Q/-Q/+Q above, A/B/C below, d and 2d between plates, S above switch gap
+  \draw[fill=tintmath,draw=bookfg] (-0.09,-1.0) rectangle (0.09,1.0);
+  \draw[fill=tintmath,draw=bookfg] (1.01,-1.0) rectangle (1.19,1.0);
+  \draw[fill=tintmath,draw=bookfg] (3.21,-1.0) rectangle (3.39,1.0);
+  \node[above,font=\scriptsize] at (0,1.08) {$2Q$};
+  \node[above,font=\scriptsize] at (1.1,1.08) {$-Q$};
+  \node[above,font=\scriptsize] at (3.3,1.08) {$+Q$};
+  \node[below,font=\scriptsize] at (0,-1.08) {$A$};
+  \node[below,font=\scriptsize] at (1.1,-1.08) {$B$};
+  \node[below,font=\scriptsize] at (3.3,-1.08) {$C$};
+  \node[font=\scriptsize] at (0.55,-1.3) {$d$};
+  \node[font=\scriptsize] at (2.2,-1.3) {$2d$};
+  \draw[bookfg] (0,-1.0) -- (0,-1.7) -- (1.75,-1.7);
+  \draw[bookfg] (1.75,-1.7) -- (2.15,-1.48);
+  \draw[bookfg] (2.25,-1.7) -- (3.3,-1.7) -- (3.3,-1.0);
+  \node[above,font=\scriptsize] at (1.95,-1.42) {$S$};
+\end{tikzpicture}
+\end{adjustbox}
+\figcaption[fig:shorting-three-plates]{Plates $A(2Q)$, $B(-Q)$, $C(+Q)$ with switch S shorting A and C; $d_{AB}=d$, $d_{BC}=2d$.}
+\end{center}
+% PAGE 22 COMPLETE
+
+% === PAGE 23 START ===
+% SRC p23: "Solution Whenever two plates are connected"
+\textbf{Solution:} Whenever two plates are connected through a switch (shorted), their potentials become equal, which essentially means that work done by electric field in going from one plate to the other becomes zero.
+
+Now let a charge $q$ flow through switch S. The extreme faces will get half the total charge of the system (which is still same as before), thus extreme faces get a charge $Q$ each. Charges of other faces are represented in terms of variable $q$ (using charge conservation and the fact that facing faces get equal and opposite charges).
+
+% SOURCE: page 23, diagram 1
+% GLOBAL ID: G32
+% FIGSPEC G32 | The three plates with the face charges written beside each face in terms of Q and q: plate A: Q (left face), Q-q (right face); plate B: -(Q-q) (left face), -q (right face); plate C: q (left face), Q (right face). Switch wire below with a small arrow labelled q showing charge flowing through S from the A side towards the C side.
+%   | labels: face charges Q, Q-q, -(Q-q), -q, q, Q; plate letters A, B, C; q (flow arrow), S (switch)
+%   | arrows/senses: flow arrow on the switch wire pointing from A towards C
+%   | angles: none
+%   | contacts/attachments: switch wire joins A and C
+%   | layout: plates left to right, switch below | legible: cramped
+\begin{center}
+\begin{adjustbox}{max width=0.65\linewidth}
+\begin{tikzpicture}[>=Stealth]
+% AUDIT KEY COORDS: plates at x=0,1.4,3.6 (width 0.24, height 1.9); wire y=-1.6 | CLEARANCES: labels >=3pt from walls
+%   | LABELS: face charges beside faces (haloed), plate letters below, q on flow arrow, S at switch
+  \draw[fill=tintmath,draw=bookfg] (-0.12,-0.95) rectangle (0.12,0.95);
+  \draw[fill=tintmath,draw=bookfg] (1.28,-0.95) rectangle (1.52,0.95);
+  \draw[fill=tintmath,draw=bookfg] (3.48,-0.95) rectangle (3.72,0.95);
+  \tlbg[left,font=\scriptsize]{-0.14,0.55}{$Q$}
+  \tlbg[right,font=\scriptsize]{0.14,0.55}{$Q-q$}
+  \tlbg[left,font=\scriptsize]{1.26,0.55}{$-(Q-q)$}
+  \tlbg[right,font=\scriptsize]{1.54,0.55}{$-q$}
+  \tlbg[left,font=\scriptsize]{3.46,0.55}{$q$}
+  \tlbg[right,font=\scriptsize]{3.74,0.55}{$Q$}
+  \node[below,font=\scriptsize] at (0,-1.02) {$A$};
+  \node[below,font=\scriptsize] at (1.4,-1.02) {$B$};
+  \node[below,font=\scriptsize] at (3.6,-1.02) {$C$};
+  \draw[bookfg] (0,-0.95) -- (0,-1.6) -- (1.5,-1.6);
+  \draw[bookfg] (1.5,-1.6) -- (1.9,-1.38);
+  \draw[bookfg] (2.0,-1.6) -- (3.6,-1.6) -- (3.6,-0.95);
+  \draw[->,accentwarn,thick] (0.35,-1.42) -- (0.95,-1.42);
+  \node[above,font=\scriptsize] at (0.65,-1.4) {$q$};
+  \node[above,font=\scriptsize] at (1.7,-1.32) {$S$};
+\end{tikzpicture}
+\end{adjustbox}
+\figcaption[fig:shorting-faces]{Face charges with flow variable $q$: extreme faces keep $Q$ each, facing pairs cancel.}
+\end{center}
+
+Now field between A \& B is $E_1 = \dfrac{Q-q}{A\varepsilon_0}\,\hat{i}$ and that between B \& C is $E_2 = -\dfrac{q}{A\varepsilon_0}\,\hat{i}$. Since A \& C are now equipotential, work done by electric field in going from A to C must be zero. Thus
+\[
+\frac{Q-q}{A\varepsilon_0}\cdot d + \left(-\frac{q}{A\varepsilon_0}\right)\cdot 2d = 0
+\;\Rightarrow\;
+Q - q = 2q
+\;\Rightarrow\;
+q = \frac{Q}{3}.
+\]
+Thus a total charge of $Q/3$ flows from plate A to plate C. (Actually this is equivalent to saying $-Q/3$ flows from C to A, which is in a way more correct because actually electrons will flow.)
+
+\examplehead[ex:four-plate-two-switches]{Four parallel plates with two switches}
+Consider the system of four parallel plates as shown in the figure. The initial charges are indicated. Find the net charge flown through switches $S_1$ and $S_2$ after both of them are closed.
+
+% SOURCE: page 23, diagram 2
+% GLOBAL ID: G33
+% FIGSPEC G33 | Four vertical plates A, B, C, D with initial charges 2q, -q, +q, -2q written above them and separations d, 2d, d. Switch wire S1 runs below the plates joining A and C; a second wire S2, drawn still lower, joins B and D; each wire carries an open switch symbol.
+%   | labels: 2q, -q, q, -2q (above plates), A, B, C, D (below plates), d, 2d, d (separations), S1, S2 (switches)
+%   | arrows/senses: none
+%   | angles: none
+%   | contacts/attachments: S1 joins A-C, S2 joins B-D
+%   | layout: plates left to right, two switch wires below | legible: yes
+\begin{center}
+\begin{adjustbox}{max width=0.7\linewidth}
+\begin{tikzpicture}[>=Stealth]
+% AUDIT KEY COORDS: plates at x=0,1.1,3.3,4.4 (width 0.18, height 1.9); S1 wire y=-1.5, S2 wire y=-2.0 | CLEARANCES: labels >=3pt from walls
+%   | LABELS: charges above, plate letters below, separations d/2d/d, S1 and S2 at switch gaps
+  \draw[fill=tintmath,draw=bookfg] (-0.09,-0.95) rectangle (0.09,0.95);
+  \draw[fill=tintmath,draw=bookfg] (1.01,-0.95) rectangle (1.19,0.95);
+  \draw[fill=tintmath,draw=bookfg] (3.21,-0.95) rectangle (3.39,0.95);
+  \draw[fill=tintmath,draw=bookfg] (4.31,-0.95) rectangle (4.49,0.95);
+  \node[above,font=\scriptsize] at (0,1.03) {$2q$};
+  \node[above,font=\scriptsize] at (1.1,1.03) {$-q$};
+  \node[above,font=\scriptsize] at (3.3,1.03) {$q$};
+  \node[above,font=\scriptsize] at (4.4,1.03) {$-2q$};
+  \node[below,font=\scriptsize] at (0,-1.03) {$A$};
+  \node[below,font=\scriptsize] at (1.1,-1.03) {$B$};
+  \node[below,font=\scriptsize] at (3.3,-1.03) {$C$};
+  \node[below,font=\scriptsize] at (4.4,-1.03) {$D$};
+  \node[font=\scriptsize] at (0.55,-1.12) {$d$};
+  \node[font=\scriptsize] at (2.2,-1.12) {$2d$};
+  \node[font=\scriptsize] at (3.85,-1.12) {$d$};
+  \draw[bookfg] (0,-0.95) -- (0,-1.5) -- (1.5,-1.5);
+  \draw[bookfg] (1.5,-1.5) -- (1.9,-1.28);
+  \draw[bookfg] (2.0,-1.5) -- (3.3,-1.5) -- (3.3,-0.95);
+  \node[above,font=\scriptsize] at (1.7,-1.22) {$S_1$};
+  \draw[bookfg] (1.1,-0.95) -- (1.1,-2.0) -- (2.55,-2.0);
+  \draw[bookfg] (2.55,-2.0) -- (2.95,-1.78);
+  \draw[bookfg] (3.05,-2.0) -- (4.4,-2.0) -- (4.4,-0.95);
+  \node[above,font=\scriptsize] at (2.75,-1.72) {$S_2$};
+\end{tikzpicture}
+\end{adjustbox}
+\figcaption[fig:four-plate-switches]{Four plates $A(2q)$, $B(-q)$, $C(q)$, $D(-2q)$; $S_1$ shorts A--C, $S_2$ shorts B--D.}
+\end{center}
+% PAGE 23 COMPLETE
+
+% === PAGE 24 START ===
+% SRC p24: "Solution Let x and y be"
+\textbf{Solution:} Let $x$ and $y$ be the charges flown through the switches. Charges on extreme faces must each be 0. Now by charge conservation and using the fact that facing faces get equal and opposite charges, we have shown the charges on each face in terms of variables $x$ \& $y$. Now we have two unknowns $x$ \& $y$ and we can make two equations using the fact that plates A \& C are at same potential and plates B \& D are at same potential, i.e. work done by electric field in going from one plate to the other is zero. Thus
+
+% SOURCE: page 24, diagram 1
+% GLOBAL ID: G34
+% FIGSPEC G34 | The four plates with every face charge written in terms of q, x, y: plate A: 0 (left face), 2q-x (right face); plate B: -(2q-x) (left), q-x-y (right); plate C: -(q-x-y) (left), 2q-y (right); plate D: -(2q-y) (left), 0 (right). Separations d, 2d, d; switch wires S1 (A-C) and S2 (B-D) below.
+%   | labels: face charges 0, 2q-x, -(2q-x), q-x-y, -(q-x-y), 2q-y, -(2q-y), 0; plate letters; separations; S1, S2
+%   | arrows/senses: none
+%   | angles: none
+%   | contacts/attachments: S1 joins A-C, S2 joins B-D
+%   | layout: four plates left to right, switch wires below | legible: cramped
+\begin{center}
+\begin{adjustbox}{max width=0.85\linewidth}
+\begin{tikzpicture}[>=Stealth]
+% AUDIT KEY COORDS: plates at x=0,1.5,4.5,6.0 (width 0.44, height 1.9); S1 wire y=-1.7, S2 wire y=-2.15 | CLEARANCES: labels >=3pt from walls
+%   | LABELS: face charges beside faces (haloed), plate letters below, d/2d/d, S1, S2
+  \draw[fill=tintmath,draw=bookfg] (-0.22,-0.95) rectangle (0.22,0.95);
+  \draw[fill=tintmath,draw=bookfg] (1.28,-0.95) rectangle (1.72,0.95);
+  \draw[fill=tintmath,draw=bookfg] (4.28,-0.95) rectangle (4.72,0.95);
+  \draw[fill=tintmath,draw=bookfg] (5.78,-0.95) rectangle (6.22,0.95);
+  \tlbg[left,font=\scriptsize]{-0.24,0.5}{$0$}
+  \tlbg[right,font=\scriptsize]{0.24,0.5}{$2q-x$}
+  \tlbg[left,font=\scriptsize]{1.26,0.5}{$-(2q-x)$}
+  \tlbg[right,font=\scriptsize]{1.74,0.5}{$q-x-y$}
+  \tlbg[left,font=\scriptsize]{4.26,0.5}{$-(q-x-y)$}
+  \tlbg[right,font=\scriptsize]{4.74,0.5}{$2q-y$}
+  \tlbg[left,font=\scriptsize]{5.76,0.5}{$-(2q-y)$}
+  \tlbg[right,font=\scriptsize]{6.24,0.5}{$0$}
+  \node[below,font=\scriptsize] at (0,-1.02) {$A$};
+  \node[below,font=\scriptsize] at (1.5,-1.02) {$B$};
+  \node[below,font=\scriptsize] at (4.5,-1.02) {$C$};
+  \node[below,font=\scriptsize] at (6.0,-1.02) {$D$};
+  \node[font=\scriptsize] at (0.75,-1.12) {$d$};
+  \node[font=\scriptsize] at (3.0,-1.12) {$2d$};
+  \node[font=\scriptsize] at (5.25,-1.12) {$d$};
+  \draw[bookfg] (0,-0.95) -- (0,-1.7) -- (2.1,-1.7);
+  \draw[bookfg] (2.1,-1.7) -- (2.5,-1.48);
+  \draw[bookfg] (2.6,-1.7) -- (4.5,-1.7) -- (4.5,-0.95);
+  \node[above,font=\scriptsize] at (2.3,-1.42) {$S_1$};
+  \draw[bookfg] (1.5,-0.95) -- (1.5,-2.15) -- (3.3,-2.15);
+  \draw[bookfg] (3.3,-2.15) -- (3.7,-1.93);
+  \draw[bookfg] (3.8,-2.15) -- (6.0,-2.15) -- (6.0,-0.95);
+  \node[above,font=\scriptsize] at (3.5,-1.87) {$S_2$};
+\end{tikzpicture}
+\end{adjustbox}
+\figcaption[fig:four-plate-faces-xy]{Face charges in terms of the flown charges $x$ and $y$; extreme faces are zero.}
+\end{center}
+
+\[
+\frac{1}{A\varepsilon_0}\Big[(2q-x)\,d + (q-x-y)\,2d\Big] = 0 \quad (1)
+\]
+\[
+\frac{1}{A\varepsilon_0}\Big[(q-x-y)\,2d + (2q-y)\,d\Big] = 0 \quad (2)
+\]
+Solving (1) \& (2) we get $x = \dfrac{4q}{5}$, $y = \dfrac{4q}{5}$; thus charge flown through both switches is $4q/5$ each.
+
+\topic{Facing Faces of Cylindrical/Spherical Shells Get Equal and Opposite Charge}
+
+This is just a consequence of the property that surface of a cavity gets a charge equal in magnitude and opposite sign to the charge enclosed by the cavity. (Each shell is like a conductor with cavity.)
+
+\examplehead[ex:three-shells-switch]{Three concentric shells shorted by a switch}
+Consider a system of three concentric shells. Find the charge flown through switch S after it is closed to short the innermost and outermost shells.
+
+% SOURCE: page 24, diagram 2
+% GLOBAL ID: G35
+% FIGSPEC G35 | Three concentric shells with radii r, 2r, 3r and net charges q, 2q, 3q. Radius arrows from the centre mark each radius at well separated angles. A switch wire runs from the innermost shell to the outermost shell (passing the middle shell), carrying an open switch symbol S and a small arrow labelled x for the charge to be flown.
+%   | labels: q, 2q, 3q (net shell charges), r, 2r, 3r (radii), S (switch), x (flow arrow)
+%   | arrows/senses: x arrow on the switch wire pointing outwards (inner to outer)
+%   | angles: radius arrows at 160, 200 and 230 degrees to avoid label collisions
+%   | contacts/attachments: switch wire joins innermost and outermost shells
+%   | layout: concentric circles, labels stacked vertically at top | legible: yes
+\begin{center}
+\begin{adjustbox}{max width=0.5\linewidth}
+\begin{tikzpicture}[>=Stealth]
+% AUDIT KEY COORDS: centre=(0,0), radii 0.8/1.6/2.4; switch wire along 300 deg; labels q(0,0.95) 2q(0,1.75) 3q(0,2.56) | CLEARANCES: labels >=3pt from rims
+%   | LABELS: q, 2q, 3q above each rim; r, 2r, 3r on radius arrows; S and x near the switch | INVARIANT RELAXED: switch wire drawn straight through the middle shell gap
+  \begin{scope}[on background layer]
+    \fill[tintmath,even odd rule] (0,0) circle (2.4) circle (1.6);
+    \fill[tintnote,even odd rule] (0,0) circle (1.6) circle (0.8);
+  \end{scope}
+  \draw[bookfg] (0,0) circle (0.8);
+  \draw[bookfg] (0,0) circle (1.6);
+  \draw[bookfg] (0,0) circle (2.4);
+  \draw[->,muted] (0,0) -- (160:0.8);
+  \node[above left,font=\scriptsize] at (160:0.62) {$r$};
+  \draw[->,muted] (0,0) -- (200:1.6);
+  \node[below left,font=\scriptsize] at (200:1.35) {$2r$};
+  \draw[->,muted] (0,0) -- (230:2.4);
+  \node[below left,font=\scriptsize] at (230:2.1) {$3r$};
+  \node[font=\scriptsize] at (0,0.98) {$q$};
+  \node[font=\scriptsize] at (0,1.78) {$2q$};
+  \node[above,font=\scriptsize] at (0,2.48) {$3q$};
+  \draw[bookfg] (300:0.8) -- (300:1.15);
+  \draw[bookfg] (300:1.15) -- ++(0.18,0.2);
+  \draw[bookfg] (300:1.35) -- (300:2.4);
+  \node[right,font=\scriptsize] at (300:1.2) {$S$};
+  \draw[->,accentwarn,thick] (300:1.75) -- (300:2.1);
+  \node[right,font=\scriptsize] at (300:1.9) {$x$};
+\end{tikzpicture}
+\end{adjustbox}
+\figcaption[fig:three-shells-switch]{Three thin concentric shells ($q$, $2q$, $3q$ at $r$, $2r$, $3r$); switch S shorts the innermost and outermost shells.}
+\end{center}
+
+\textbf{Solution:} After closing the switch the potential of inner shell will become equal to that of outer shell and we shall use this
+% PAGE 24 COMPLETE

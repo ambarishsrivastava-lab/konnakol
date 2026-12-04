@@ -1,0 +1,98 @@
+\documentclass[11pt,twoside,openany]{book}
+\usepackage[a4paper,inner=2.4cm,outer=1.8cm,top=2.2cm,bottom=2.2cm,headheight=22pt]{geometry}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{amsmath,amssymb}
+\usepackage{needspace}
+\usepackage{tikz}
+\usepackage{adjustbox}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{arrows.meta,patterns,calc,decorations.pathmorphing,backgrounds}
+\usepackage{fancyhdr}
+\usepackage[hidelinks]{hyperref}
+
+% --- INVERTIBLE SEMANTIC PALETTE (PRINT/EBOOK DEFAULT vs. DARK-MODE) ---
+\newif\ifprintedition \printeditiontrue
+\ifprintedition
+  \definecolor{bookbg}{HTML}{FFFFFF}  \definecolor{bookfg}{HTML}{111111}
+  \definecolor{accenthead}{HTML}{0B6E4F} \definecolor{accentnote}{HTML}{9A6200}
+  \definecolor{accentmath}{HTML}{0072A8} \definecolor{accentwarn}{HTML}{B53A1D}
+\else
+  \definecolor{bookbg}{HTML}{12151B}  \definecolor{bookfg}{HTML}{E4E0D6}
+  \definecolor{accenthead}{HTML}{6FBF9A} \definecolor{accentnote}{HTML}{D4B46A}
+  \definecolor{accentmath}{HTML}{7AAFCB} \definecolor{accentwarn}{HTML}{D58A72}
+\fi
+
+% --- READY-MADE TINTS ---
+\colorlet{tinthead}{accenthead!22!bookbg} \colorlet{tintnote}{accentnote!25!bookbg}
+\colorlet{tintmath}{accentmath!20!bookbg} \colorlet{tintwarn}{accentwarn!22!bookbg}
+\colorlet{tintfg}{bookfg!18!bookbg}       \colorlet{muted}{bookfg!60!bookbg}
+
+\pagecolor{bookbg}
+\color{bookfg}
+\AtBeginDocument{\pagecolor{bookbg}\color{bookfg}}
+
+% --- STATIC RUNNING HEADERS & PAGINATION ---
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE]{\small\color{bookfg!75}\thepage\quad\textsc{Chapter \thechapter}}
+\fancyhead[RO]{\small\color{bookfg!75}\textsc{Conductor}\quad\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{bookfg!40}\leaders\hrule height \headrulewidth\hfill}}
+% --- MANDATORY BRANDING ---
+\newcommand{\brandfooter}{\scriptsize\color{bookfg!75}Android and Windows App: Online Physics Shelter\quad\textbar\quad YouTube: @ambarishphysics, @thephysicsshelter}
+\fancyfoot[C]{\brandfooter}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\brandfooter}\renewcommand{\headrulewidth}{0pt}}
+\clubpenalty=10000
+\widowpenalty=10000
+\raggedbottom
+
+% --- SAFE HEADINGS, EXAMPLES & FIGURES ---
+\newcommand{\topic}[1]{\Needspace{6\baselineskip}\section{\textcolor{accenthead}{#1}}%
+  \vspace{-6pt}{\color{accenthead!60!bookbg}\hrule}\vspace{6pt}\nopagebreak}
+
+\newcounter{exnum}[chapter]\renewcommand{\theexnum}{\thechapter.\arabic{exnum}}
+\newcommand{\examplehead}[2][]{\Needspace{5\baselineskip}\refstepcounter{exnum}%
+  \if\relax\detokenize{#1}\relax\else\label{#1}\fi
+  \par\medskip\noindent\textbf{\textcolor{accentnote}{Example \theexnum
+  \if\relax\detokenize{#2}\relax\else: #2\fi}}}
+
+\newcounter{fignum}[chapter]\renewcommand{\thefignum}{\thechapter.\arabic{fignum}}
+\newcommand{\figcaption}[2][]{\refstepcounter{fignum}%
+  \if\relax\detokenize{#1}\relax\else\label{#1}\fi
+  \par\smallskip{\centering\small\textbf{Figure \thefignum:} #2\par}\medskip}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+
+% --- FIGURE HELPERS (palette-safe in both editions) ---
+\newcommand{\vecdraw}[3]{\draw[-{Stealth[length=2.2mm]},very thick,#1] (#2) -- (#3);}
+\newcommand{\tlbg}[3][]{\node[#1,fill=bookbg,draw=none,fill opacity=0.92,text opacity=1,inner sep=1.2pt,rounded corners=1.2pt] at (#2) {#3};}
+% \TanPt{name}{A}{P}{r}{s}: coordinate (name) = tangent point on circle (centre P, radius r) of the line from point A; s=1 upper/left, s=-1 lower/right
+\newcommand{\TanPt}[5]{\pgfpointdiff{\pgfpointanchor{#2}{center}}{\pgfpointanchor{#3}{center}}\pgfgetlastxy{\dxa}{\dya}%
+  \pgfmathsetmacro{\dx}{\dxa/1cm}\pgfmathsetmacro{\dy}{\dya/1cm}\pgfmathsetmacro{\dd}{veclen(\dx,\dy)}%
+  \pgfmathsetmacro{\ph}{atan2(\dy,\dx)}\pgfmathsetmacro{\th}{\ph+#5*acos(-#4/\dd)}%
+  \path (#3)++(\th:#4) coordinate (#1);\expandafter\xdef\csname ang#1\endcsname{\th}}
+\newcommand{\FigPlaceholder}[1]{\begin{center}\fbox{\parbox{0.8\textwidth}{\small
+  \textcolor{accentwarn}{\textbf{Figure not reproduced (not legible in source).}} #1}}\end{center}}
+
+\begin{document}
+\pagecolor{bookbg}\color{bookfg}
+\setcounter{chapter}{43}
+\chapter{Conductor}
+\begin{center}\small\color{bookfg!85}Copyright Ambarish Srivastava (Ambarish Sir)\\Android and Windows App: Online Physics Shelter\end{center}
+
+\InputIfFileExists{batch01}{}{}
+\InputIfFileExists{batch02}{}{}
+\InputIfFileExists{batch03}{}{}
+\InputIfFileExists{batch04}{}{}
+\InputIfFileExists{batch05}{}{}
+\InputIfFileExists{batch06}{}{}
+\InputIfFileExists{batch07}{}{}
+\InputIfFileExists{batch08}{}{}
+\InputIfFileExists{batch09}{}{}
+\InputIfFileExists{batch10}{}{}
+\InputIfFileExists{batch11}{}{}
+\InputIfFileExists{batch12}{}{}
+
+\end{document}

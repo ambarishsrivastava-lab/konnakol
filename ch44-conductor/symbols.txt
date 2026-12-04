@@ -1,0 +1,56 @@
+# Symbol registry — Chapter 44 (Conductor)
+
+## Latin
+A        area (plate/disc face, Gaussian surfaces); point A (sphere in Ex 44.22, MCQ point in Ex 44.21)
+B        point B / plate B
+C        centre C; shell C (Ex 44.22); constant C = d1^2/r1^2 = d2^2/r2^2 (p34)
+d        separation (sphere-shell gap in Ex 44.22); general plate gap
+d1, d2   gaps between plates A-B and B-C (Ex 44.24); distances d1, d2 of collapsed patches from P (p34)
+ds, dS   surface patch element
+dA1, dA2 shell patches collinear with P; dA1', dA2' their collapsed areas
+E        electric field; E0 external uniform field; E1, E2 fields of the two face layers; E1', E2' collapsed-patch fields at P
+F        force (hemisphere, rod, sphere-two-parts); F1, F2 forces in p20 relation E0 = (F2-F1)/Q
+I, II, III, IV  field regions (four-sheets example)
+k        1/(4 pi eps0)
+M, M', N, N'  points used in the similar-triangles argument (p34)
+O        centre / origin; point O (Irodov orifice); point O (pyramid apex)
+P        point P on the equatorial disc (p34); point P (general)
+Q        given/total charge; source charge in Ex 44.26; Q-x, x, y charges in Ex 44.22
+Q1..Q8   face charges of multi-plate systems
+QA..QD   plate charges (four-plate example)
+R        outer/large radius; sphere radius (Ex 44.19, 44.20, 44.25, 44.27)
+r        inner/small radius; shell radius (Ex 44.21); distance from cavity centre (p20 region); face radius r = R sin(theta) (p37)
+r1, r2   radii of spheres A and B (Ex 44.22); radii of shell patches' footpoints (p34)
+S        switch (generic); S1, S2 switches in Ex 44.24
+T        tension (Krotov tear example)
+V        potential; V_inner, V_outer; V_earth; V1, V2 potentials of two spheres
+x, y     unknown flown/induced charges
+_hat i   unit vector i-hat (force direction, p37)
+
+## Greek
+sigma    surface charge density (generic); sigma0 uniform density; sigma1, sigma2 face/curved-surface densities; sigma' collapsed disc density (p34-35); sigma_o outer-surface density; sigma_c cavity-wall density
+rho_c    volume charge density in cavity (shielding example)
+eta      linear density used in sheet/rod contexts
+lambda, mu  densities appearing on p19 (used but not defined by the author)
+theta    polar angle (sphere patch p11, p34, cap angle p37); general angle
+phi      azimuthal angle (dS = R^2 sin(theta) dtheta dphi)
+Omega    solid angle of the cap (p37), Omega = pi
+varepsilon_0  permittivity of free space
+pi, sqrt(2)   constants appearing in results
+
+## Numered / misc results kept verbatim
+E0 = (F2 - F1)/Q                                   (p20)
+x = y = 4q/5                                       (p24, Ex 44.17)
+x = 3q/2                                           (p25, Ex 44.18)
+q = -Q                                             (p28, Ex 44.19)
+V_inner = kQ/r + k(-Q)/R                           (p28, Ex 44.19)
+x = 3Q/2                                           (p29, Ex 44.20)
+x = 3q, Ans (b)                                    (p29-30, Ex 44.21)
+x = Q r2 (d+r2) / (d(r1+r2) + r2^2), y = -x        (p31, Ex 44.22 exact)
+x = Q r2^2/(r1 d + r2^2), y = -Q r2^2/(r1 d + r2^2)(p31, Ex 44.22 approx)
+x = -Q d2/(d1+d2), Q+x = Q d1/(d1+d2)              (p33, Ex 44.24)
+sigma' = 2 sigma / cos theta                       (p34)
+sigma' = Q / (2 pi R sqrt(R^2 - r^2))              (p35, Ans)
+q = 3Q/4                                           (p37, Ex 44.27)
+theta = 60 deg, r = sqrt(3) R / 2                  (p37)
+F = 45 Q^2 / (128 pi eps0 R^2) (i-hat)             (p37, Ans)

@@ -1,0 +1,177 @@
+% Not compiled; checked by reading only.
+% === PAGE 7 START ===
+% SRC p7: "and only one configuration ofthe conductor"
+and only one configuration of the conductor (for given fixed config.\ of universe and total charge on the conductor) for which the field inside the conductor will become zero everywhere.
+
+This has a profound consequence for it means that if somehow we are able to find such a configuration (maybe through an intelligent guess) then we need to look no further for any other solution, for there is no other solution except the one that we guessed.
+
+% SRC p7: "9 FIELD In Unonupied Cavity Of"
+\topic{Field in ``Unoccupied'' Cavity of a Conductor is Zero}
+
+We shall provide two proofs of this fact.
+
+\textbf{(I)} Suppose field lines exist in an unoccupied cavity, they must emanate from surface of cavity and also terminate at the cavity surface, thus making the conductor at lower potential than itself. (Alternatively if we move along such a field line and complete the circuit through material of conductor, then clearly work done in such a closed path will be non-zero. Note that for such field lines to exist, cavity will have to get equal and opposite charges as can be readily seen by drawing a Gaussian surface just outside the cavity.)
+
+% SOURCE: page 7, diagram 1
+% GLOBAL ID: G12
+% FIGSPEC G12 | A conductor blob containing an empty (white) cavity. Inside the cavity, field lines run from the left wall to the right wall; plus signs sit on the left part of the cavity wall and minus signs on the right part; arrowheads on the field lines point from the plus side toward the minus side.
+%   | labels: none (only + and - signs)
+%   | arrows/senses: three cavity field lines tail left head RIGHT (from + side to - side)
+%   | angles: none
+%   | contacts/attachments: field line tails and heads touch the cavity wall; signs sit on the cavity wall
+%   | layout: cavity centred inside the blob | legible: yes
+\begin{center}
+\begin{adjustbox}{max width=0.5\linewidth}
+\begin{tikzpicture}[>=Stealth]
+% AUDIT KEY COORDS: blob=(0,0) ellipse 1.6x1.15, cavity=(0,0) ellipse 0.8x0.55 | CLEARANCES: signs 0.1 inside cavity wall, field lines 0.12 clear of signs
+%   | LABELS: + (left cavity wall x2), - (right cavity wall x2) | INVARIANT RELAXED: irregular blob drawn as a smooth ellipse (schematic redraw)
+  \begin{scope}[on background layer]
+    \draw[fill=tintmath,draw=bookfg] (0,0) ellipse (1.6 and 1.15);
+    \draw[fill=bookbg,draw=bookfg] (0,0) ellipse (0.8 and 0.55);
+  \end{scope}
+  \draw[->,muted] (-0.62,0.18) .. controls (0,0.3) .. (0.62,0.18);
+  \draw[->,muted] (-0.66,0) -- (0.66,0);
+  \draw[->,muted] (-0.62,-0.18) .. controls (0,-0.3) .. (0.62,-0.18);
+  \node[font=\scriptsize] at (-0.72,0.32) {$+$};
+  \node[font=\scriptsize] at (-0.72,-0.34) {$+$};
+  \node[font=\scriptsize] at (0.72,0.32) {$-$};
+  \node[font=\scriptsize] at (0.72,-0.34) {$-$};
+\end{tikzpicture}
+\end{adjustbox}
+\figcaption[fig:cavity-field-lines]{Hypothetical field lines in an unoccupied cavity, running from $+$ to $-$ on the cavity wall.}
+\end{center}
+
+\textbf{(II)} By using Existence and Uniqueness Theorem: consider first the conductor without the cavity. If it has some net charge, it will distribute it on its outer surface such that superposition of universe's field with conductor's own field gives a zero net field. Now if we create a cavity in such a conductor by digging up neutral material, the field in the volume still remains zero (including cavity region). Since we have found one way of making field in the conductor, this must be
+% PAGE 7 COMPLETE
+
+% === PAGE 8 START ===
+% SRC p8: "the only configuration and it doesmakethefield"
+the only configuration, and it does make the field in cavity also zero.
+
+% SRC p8: "10 SURFACE CHARGE DENSITY OF UNOSIUPIET"
+\topic{Surface Charge Density of ``Unoccupied'' Cavity is Zero}
+
+Since there exists no field lines in an unoccupied cavity, there cannot be any local charge density on cavity surface. (Because from a positive charge, field lines must emanate and terminate on a negative charge.) Alternatively we can easily show that such a charge density on an unoccupied cavity surface will violate Gauss' law. (Consider the Gaussian surface shown in the figure. Net flux associated with it is zero $\Rightarrow$ neither there is field in cavity nor in the metal matrix $\Rightarrow$ it can't have any enclosed charge $\Rightarrow$ $\sigma = 0$ on surface of cavity.)
+
+% SOURCE: page 8, diagram 1
+% GLOBAL ID: G13
+% FIGSPEC G13 | A conductor blob with an empty (white) cavity; a dashed Gaussian surface is drawn in the metal just outside the cavity wall; a few plus signs sit on the outer surface of the conductor.
+%   | labels: none (only + signs)
+%   | arrows/senses: none
+%   | angles: none
+%   | contacts/attachments: the dashed Gaussian curve encloses the cavity without touching it
+%   | layout: cavity centred inside the blob | legible: yes
+\begin{center}
+\begin{adjustbox}{max width=0.45\linewidth}
+\begin{tikzpicture}[>=Stealth]
+% AUDIT KEY COORDS: blob=(0,0) ellipse 1.6x1.15, cavity=(0,0) ellipse 0.75x0.5, gaussian=(0,0) ellipse 0.9x0.63 | CLEARANCES: gaussian 0.13 outside cavity wall
+%   | LABELS: + (outer surface x2) | INVARIANT RELAXED: irregular blob drawn as a smooth ellipse (schematic redraw)
+  \begin{scope}[on background layer]
+    \draw[fill=tintmath,draw=bookfg] (0,0) ellipse (1.6 and 1.15);
+    \draw[fill=bookbg,draw=bookfg] (0,0) ellipse (0.75 and 0.5);
+  \end{scope}
+  \draw[dashed,muted] (0,0) ellipse (0.9 and 0.63);
+  \node[font=\scriptsize] at (-1.15,0.75) {$+$};
+  \node[font=\scriptsize] at (1.15,0.75) {$+$};
+\end{tikzpicture}
+\end{adjustbox}
+\figcaption[fig:unoccupied-cavity-gauss]{Gaussian surface (dashed) through the metal just outside an unoccupied cavity.}
+\end{center}
+
+% SRC p8: "11 SURFACE OF OCCUPIED"
+\topic{Surface of ``Occupied'' Cavity Gets Negative of the Charge Enclosed}
+
+Suppose we place a charge $+q$ in the cavity of a neutral conductor as shown in the figure. Then due to induction, cavity surface will get negatively charged. If we make a Gaussian surface through metal matrix, tightly hugging the cavity everywhere, then flux through this surface must be zero ($\Rightarrow$ $\vec{E} = 0$ in metal matrix) $\Rightarrow$ cavity surface must have exactly negative of the charge enclosed so that net charge enclosed by our Gaussian surface may be zero. Now since conductor is overall neutral, for charge conservation, a $+q$ will move towards outer surface of the conductor.
+
+% SOURCE: page 8, diagram 2
+% GLOBAL ID: G14
+% FIGSPEC G14 | Two panels of the same conductor blob with a cavity: (left) charge +q sitting inside the cavity, nothing else; (right) the same scene with a dashed Gaussian surface through the metal hugging the cavity, minus signs on the cavity surface and plus signs on the outer surface of the conductor.
+%   | labels: +q (inside cavity, both panels); - (cavity surface, right panel, x2); + (outer surface, right panel, x2)
+%   | arrows/senses: none
+%   | angles: none
+%   | contacts/attachments: the dashed Gaussian curve runs in the metal, close to the cavity wall; +q sits inside the cavity
+%   | layout: two blobs side by side | legible: yes
+\begin{center}
+\begin{adjustbox}{max width=0.7\linewidth}
+\begin{tikzpicture}[>=Stealth]
+% AUDIT KEY COORDS: blobL=(0,0) ellipse 1.05x0.85, cavityL=(0,0) ellipse 0.45x0.32; blobR=(3.1,0) same sizes; gaussianR=(3.1,0) ellipse 0.56x0.4 | CLEARANCES: gaussian 0.1 outside cavity wall
+%   | LABELS: +q (right of cavity centre, both panels), - (cavity surface right panel x2), + (outer surface right panel x2) | INVARIANT RELAXED: irregular blob drawn as a smooth ellipse (schematic redraw)
+  \begin{scope}[on background layer]
+    \draw[fill=tintmath,draw=bookfg] (0,0) ellipse (1.05 and 0.85);
+    \draw[fill=bookbg,draw=bookfg] (0,0) ellipse (0.45 and 0.32);
+    \draw[fill=tintmath,draw=bookfg] (3.1,0) ellipse (1.05 and 0.85);
+    \draw[fill=bookbg,draw=bookfg] (3.1,0) ellipse (0.45 and 0.32);
+  \end{scope}
+  \fill[bookfg] (0,0) circle (0.07);
+  \node[font=\scriptsize] at (0.32,0) {$+q$};
+  \fill[bookfg] (3.1,0) circle (0.07);
+  \node[font=\scriptsize] at (3.42,0) {$+q$};
+  \draw[dashed,muted] (3.1,0) ellipse (0.56 and 0.4);
+  \node[font=\scriptsize] at (2.62,0.3) {$-$};
+  \node[font=\scriptsize] at (3.58,-0.28) {$-$};
+  \node[font=\scriptsize] at (2.15,0.62) {$+$};
+  \node[font=\scriptsize] at (4.05,0.62) {$+$};
+\end{tikzpicture}
+\end{adjustbox}
+\figcaption[fig:occupied-cavity]{A charge $+q$ placed in a cavity: cavity surface acquires $-q$, and $+q$ appears on the outer surface.}
+\end{center}
+% PAGE 8 COMPLETE
+
+% === PAGE 9 START ===
+% SRC p9: "Example A point charge to is"
+\examplehead[ex:two-shells-charges]{Charges on the faces of two enclosing shells}
+A point charge $+Q$ is enclosed inside two thin spherical shells which in turn have net charges $2Q$ and $3Q$ respectively. Find net charge on each surface 1, 2, 3 and 4. Also find potentials of inner and outer shells.
+
+\textbf{Solution:} For inner shell, $Q$ is the enclosed charge. Surface (1) gets $-Q$ and by charge conservation (2) gets $+3Q$. For outer shell, $3Q$ is the net enclosed charge in its cavity, thus surface (3) gets $-3Q$ and by charge conservation outer surface (4) must get $+6Q$.
+
+$\Rightarrow$ Note that in a system of shells enclosing other shells (not necessarily concentric) (shells may be spherical or cylindrical), facing faces will always get equal and opposite charges. Because any gaussian surface passing through metal must have zero flux (hence zero total enclosed charge). For clear understanding focus on gaussian surfaces A \& B. Both have net zero charge enclosed. 2 \& 3 have equal and opposite charges.
+
+Now potential at inner shell:
+\[
+V_{\text{in}} = k\times\frac{3Q}{2R}\;(\text{outer shell}) + k\times\frac{2Q}{R}\;(\text{inner shell}) + k\times\frac{Q}{R}\;(\text{point charge}) = \frac{9kQ}{2R}.
+\]
+
+$\Rightarrow$ Note that for an inside point, potential contribution of a shell is same as that of its surface.
+
+$\Rightarrow$ Since shells are thin we just need to consider net charges on shells for writing potentials. However if the shells were thick, we will need to consider individual charges on each surface for calculating potentials.
+
+% SOURCE: page 9, diagram 1
+% GLOBAL ID: G15
+% FIGSPEC G15 | Two thin concentric spherical shells (inner radius R, outer radius 2R) with a point charge +Q at the centre. The four faces are numbered from inside out: 1 (inner face of inner shell) carries -Q, 2 (outer face of inner shell) carries +3Q, 3 (inner face of outer shell) carries -3Q, 4 (outer face of outer shell) carries +6Q. Net charges 2Q (inner shell) and 3Q (outer shell) are written at the top of each shell. Two dashed Gaussian circles A (through the inner shell metal) and B (through the outer shell metal) are drawn.
+%   | labels: +Q (at centre), 1 with -Q (inside inner shell region), 2 with +3Q (in the gap, near inner shell), 3 with -3Q (in the gap, near outer shell), 4 with +6Q (outside), 2Q (above inner shell), 3Q (above outer shell), R and 2R (radius labels), A and B (on the dashed circles)
+%   | arrows/senses: none
+%   | angles: none
+%   | contacts/attachments: dashed circle A runs within the inner shell ring; dashed circle B runs within the outer shell ring
+%   | layout: concentric shells, face labels along the lower-right radius | legible: yes (small sketch, label positions medium confidence)
+\begin{center}
+\begin{adjustbox}{max width=0.5\linewidth}
+\begin{tikzpicture}[>=Stealth]
+% AUDIT KEY COORDS: O=(0,0); inner shell ring 0.95..1.05, outer shell ring 1.75..1.85; A r=1.0, B r=1.8 | CLEARANCES: face-label nodes in cavity (r=0.83) or gap (r=1.47..1.68) or outside (r=2.32)
+%   | LABELS: +Q (right of centre), 1/-Q (lower-right inner), 2/+3Q (gap near inner shell), 3/-3Q (gap near outer shell), 4/+6Q (outside), 2Q (above inner shell), 3Q (above outer shell), R (near inner ring), 2R (near outer ring), A (upper left on inner ring, haloed), B (upper left on outer ring, haloed) | INVARIANT RELAXED: radius dimension arrows omitted (they would cross the shells); radii given as text labels
+  \begin{scope}[on background layer]
+    \fill[tintmath,even odd rule] (0,0) circle (1.05) circle (0.95);
+    \fill[tintmath,even odd rule] (0,0) circle (1.85) circle (1.75);
+    \draw[bookfg] (0,0) circle (0.95);
+    \draw[bookfg] (0,0) circle (1.05);
+    \draw[bookfg] (0,0) circle (1.75);
+    \draw[bookfg] (0,0) circle (1.85);
+  \end{scope}
+  \draw[dashed,muted] (0,0) circle (1.0);
+  \draw[dashed,muted] (0,0) circle (1.8);
+  \fill[bookfg] (0,0) circle (0.06);
+  \node[font=\scriptsize] at (0.3,0.12) {$+Q$};
+  \node[font=\scriptsize,align=center] at (0.6,-0.6) {1\\$-Q$};
+  \node[font=\scriptsize,align=center] at (1.35,-0.62) {2\\$+3Q$};
+  \node[font=\scriptsize,align=center] at (1.4,-0.95) {3\\$-3Q$};
+  \node[font=\scriptsize,align=center] at (2.1,-1.05) {4\\$+6Q$};
+  \node[above,font=\scriptsize] at (0,1.05) {$2Q$};
+  \node[above,font=\scriptsize] at (0,1.85) {$3Q$};
+  \node[below left,font=\scriptsize] at (-0.5,-0.35) {$R$};
+  \node[below right,font=\scriptsize] at (-1.3,-1.3) {$2R$};
+  \tlbg[above left,font=\scriptsize]{135:1.0}{$A$}
+  \tlbg[above left,font=\scriptsize]{135:1.8}{$B$}
+\end{tikzpicture}
+\end{adjustbox}
+\figcaption[fig:two-shells]{Point charge $+Q$ inside two thin shells of net charges $2Q$ and $3Q$; faces 1--4 and Gaussian surfaces A, B.}
+\end{center}
+% PAGE 9 COMPLETE

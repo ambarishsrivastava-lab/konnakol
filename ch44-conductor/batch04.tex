@@ -1,0 +1,174 @@
+% Not compiled; checked by reading only.
+% === PAGE 10 START ===
+% SRC p10: "Now V at k x 3Q"
+Now potential at outer shell:
+\[
+V_{\text{out}} = k\times\frac{3Q}{2R} + k\times\frac{2Q}{2R} + k\times\frac{Q}{2R} = \frac{3kQ}{R}.
+\]
+(Here all denominators are $2R$, due to outer shell surface being an outside point).
+
+% SRC p10: "EXAMPLE IRODOV 3.140"
+\examplehead[ex:irodov-orifice-work]{Irodov 3.140}
+A point charge $q$ is located at the centre O of a spherical uncharged conducting layer provided with a small orifice (Fig.\ 3.32 of Irodov). The inside and outside radii of the layer are equal to $a$ and $b$ respectively. What amount of work has to be performed to slowly transfer the charge $q$ from the point O through the orifice and into infinity?
+
+% SOURCE: page 10, diagram 1
+% GLOBAL ID: G16
+% FIGSPEC G16 | A spherical conducting layer drawn as an annulus (inner radius a, outer radius b) with a small orifice (gap) at the top; point charge q sits at the centre O and an arrow runs from O out through the orifice. The inner surface carries the letter A and the outer surface the letter B. A second smaller sketch repeats the layer with a charge +q placed outside it.
+%   | labels: a (inner radius), b (outer radius), q (at centre O), A (inner surface), B (outer surface), +q (outside, second sketch)
+%   | arrows/senses: one arrow tail at O head OUTWARD through the orifice (up and out)
+%   | angles: none
+%   | contacts/attachments: the arrow starts at the centre charge and leaves through the orifice gap
+%   | layout: layer centred, orifice on top; second smaller sketch to the right | legible: yes (small sketch)
+\begin{center}
+\begin{adjustbox}{max width=0.55\linewidth}
+\begin{tikzpicture}[>=Stealth]
+% AUDIT KEY COORDS: O=(0,0), inner r=0.75, outer r=1.15, orifice arc 80..100 deg; panel2 centre (3.3,0) scale 0.8, +q at (3.3+1.5,0) | CLEARANCES: radius arrows inside cavity/metal along free angles
+%   | LABELS: a (radius arrow at 210deg), b (radius arrow at -30deg), q (below left of O), A (inner rim at 150deg), B (outer rim at -10deg), +q (right of second sketch) | INVARIANT RELAXED: orifice drawn as a narrow bookbg wedge; radius dimension arrows drawn only within their own region
+  \begin{scope}[on background layer]
+    \fill[tintmath,even odd rule] (0,0) circle (1.15) circle (0.75);
+    \draw[bookfg] (0,0) circle (0.75);
+    \draw[bookfg] (0,0) circle (1.15);
+  \end{scope}
+  \fill[bookbg] (80:0.7) arc (80:100:0.7) -- (100:1.2) arc (100:80:1.2) -- cycle;
+  \draw[bookfg] (80:0.75) -- (80:1.15);
+  \draw[bookfg] (100:0.75) -- (100:1.15);
+  \fill[bookfg] (0,0) circle (0.06);
+  \draw[->,accentwarn,thick] (0,0) -- (95:1.75);
+  \draw[->,muted] (0,0) -- (210:0.75);
+  \node[below left,font=\scriptsize] at (210:0.75) {$a$};
+  \draw[->,muted] (0,0) -- (-30:1.15);
+  \node[below right,font=\scriptsize] at (-30:1.15) {$b$};
+  \node[below left,font=\scriptsize] at (0,0) {$q$};
+  \node[above left,font=\scriptsize] at (150:0.75) {$A$};
+  \node[right,font=\scriptsize] at (-10:1.15) {$B$};
+  \node[below,font=\scriptsize] at (0,-1.35) {O};
+  \begin{scope}[shift={(3.3,0)}]
+    \begin{scope}[on background layer]
+      \fill[tintmath,even odd rule] (0,0) circle (0.92) circle (0.6);
+      \draw[bookfg] (0,0) circle (0.6);
+      \draw[bookfg] (0,0) circle (0.92);
+    \end{scope}
+    \fill[bookfg] (1.5,0) circle (0.06);
+    \node[above,font=\scriptsize] at (1.5,0.08) {$+q$};
+  \end{scope}
+\end{tikzpicture}
+\end{adjustbox}
+\figcaption[fig:irodov-layer]{Conducting layer with a small orifice; the charge $q$ is slowly moved from O through the orifice to infinity.}
+\end{center}
+
+\textbf{Solution:} \textbf{Method I: Self Energy \& Interaction Energy Approach.} For purpose of calculating electrostatic energy, we have to consider following energies initially:
+
+Self Energy: $A$, $B$; \quad Interaction: A--B, A--O, B--O.
+
+Thus
+\[
+U_i = \frac{kq^2}{2a} + \frac{kq^2}{2b} - \frac{kq^2}{a} + \frac{kq^2}{b} - \frac{kq^2}{b}
+= U_i = \frac{kq^2}{2}\left[\frac{1}{b} - \frac{1}{a}\right],
+\]
+finally all of them become zero when $q$ is removed to $\infty$. Thus $U_f = 0$
+\[
+\Rightarrow\quad \Delta W = U_f - U_i = \frac{kq^2}{2}\left[\frac{1}{a} - \frac{1}{b}\right].
+\]
+
+\textbf{Method II: Considering Energy Changes in Space.} Initially a thick shell like region between radii $a$ \& $b$ around the point charge is devoid of electrostatic energy, however finally this region around the charge also stores the energy and remaining space still contains the same amount of energy (as seen from frame of point charge O). Thus amount of work done must be equal to electrostatic energy stored in the thick shell like volume between radii a \& b, which is nothing but difference in self energy of shells of radii $a$ and $b$ i.e.
+\[
+\frac{kq^2}{2a} - \frac{kq^2}{2b} = \frac{kq^2}{2}\left[\frac{1}{a} - \frac{1}{b}\right].
+\]
+% PAGE 10 COMPLETE
+
+% === PAGE 11 START ===
+% SRC p11: "EXAMPLE Krotov 3.7"
+\examplehead[ex:krotov-tear]{Krotov 3.7}
+The minimum strength of a uniform electric field which can tear a conducting uncharged thin-walled sphere into two parts is known to be $E_0$. Determine the minimum electric field strength $E_1$ required to tear the sphere of twice as large radius if the thickness of its walls is the same as in the former case.
+
+\textbf{Solution:} Since all charge given to a conductor resides on its surface and the unoccupied cavity has a zero field, essentially the behavior of a conducting shell with unoccupied cavity is same as that of a solid conducting sphere. Thus to create a zero field within, shell acquires a surface charge configuration $\sigma = \sigma_0\cos\theta$ such that $E_0 = \sigma_0/3\varepsilon_0$. Now if we have a patch of area $dS$ on the shell, electrostatic force on the patch
+\[
+dF = \frac{\sigma^2}{2\varepsilon_0}\,dS
+\quad\Rightarrow\quad dF \propto E_0^2 \times dS
+\quad\Rightarrow\quad F \propto E_0^2 \times R^2.
+\]
+Now let breaking stress be $\sigma_B$ and wall thickness be $t$, then
+\[
+\sigma_B \times 2\pi R t = C E_0^2 R^2 \tag{1}
+\]
+Now let breaking field for shell of double radius be $\eta E_0$, then similar to equation (1) we can also write:
+\[
+\sigma_B \times 2\pi (2R) t = C(\eta E_0)^2 \times (2R)^2 \tag{2}
+\]
+\[
+\frac{(2)}{(1)}\quad\Rightarrow\quad 2 = 4\eta^2
+\quad\Rightarrow\quad \eta = \frac{1}{\sqrt{2}}
+\]
+$\Rightarrow$ required field $E_1 = E_0/\sqrt{2}$. \textbf{Ans.}
+
+% SRC p11: "2 ELECTROSTATIC SHIELDING"
+\topic{Electrostatic Shielding}
+
+\textbf{Symbol definitions:}
+\begin{itemize}
+\item $\rho_c$ $\rightarrow$ charge density function in cavity of conductor.
+\item $\sigma_c$ $\rightarrow$ charge density function on cavity surface.
+\item $\rho_o$ $\rightarrow$ charge density function in outer universe.
+\item $\sigma_o$ $\rightarrow$ charge density function on outer surface of conductor.
+\end{itemize}
+
+Now electrostatic shielding can be stated in symbols as:
+\[
+\vec{E}_{\rho_c} + \vec{E}_{\sigma_c} = 0 \quad\text{everywhere outside boundary I.}
+\]
+% PAGE 11 COMPLETE
+
+% === PAGE 12 START ===
+% SRC p12: "Everywhere inside boundary II Or"
+\[
+\vec{E}_{\rho_o} + \vec{E}_{\sigma_o} = 0 \quad\text{everywhere inside boundary II.}
+\]
+Or casually we can say that inner world creates zero field in the middle world and outer world and outer world creates zero field in the middle world and inner world. Thus inner world is as good as non-existent for middle and outer world and outer world is as good as non-existent for middle and inner worlds as far as electric fields are concerned.
+
+% SRC p12: "First we imagine an infinite conductor"
+\textbf{Proof of electrostatic shielding:} For any given volumetric charge distribution $\rho$ and a given surrounding surface, there always exists a surface distribution function $\sigma$ such that the combined field of $\rho$ and $\sigma$ is zero everywhere outside the surrounding surface. First we imagine an infinite conductor with cavity. Let $\rho$ be the charge density function in the cavity, then by existence and uniqueness theorem, there will be some charge density function $\sigma$, such that field due to $\rho$ and $\sigma$ is zero all the way up to infinity. Now if we start digging up neutral material from infinity all the way up to a finite point, the field still remains zero. Thus there always exists a way to create zero field in any finite conductor with a cavity just using the cavity volume charge and cavity surface charges.
+
+% SOURCE: page 12, diagram 1
+% GLOBAL ID: G17
+% FIGSPEC G17 | Two sketches of a conductor containing a cavity. Both show the cavity volume charge rho_c at the cavity centre, the cavity surface charge sigma_c on the cavity wall, the boundary marked I on the cavity surface and "E = 0" written in the metal. The left sketch additionally carries the label infinity at its top right; small arrows inside the cavity point INWARD toward the cavity centre on the left sketch and OUTWARD toward the wall on the right sketch.
+%   | labels: rho_c (cavity centre, both), sigma_c (cavity wall, both), I (cavity surface, both), E=0 (in the metal, both), infinity (top right, left sketch only)
+%   | arrows/senses: left sketch: three arrows inside cavity, tails at wall, heads INWARD (toward centre); right sketch: three arrows, tails at centre, heads OUTWARD (toward wall)
+%   | angles: none
+%   | contacts/attachments: arrow tails/heads touch the cavity wall or centre region
+%   | layout: two blobs side by side | legible: yes (arrow senses medium confidence)
+\begin{center}
+\begin{adjustbox}{max width=0.75\linewidth}
+\begin{tikzpicture}[>=Stealth]
+% AUDIT KEY COORDS: blobL=(0,0) ellipse 1.5x1.1, cavityL=(0,0) ellipse 0.62x0.44; blobR=(4.2,0) same; inf label at (1.45,1.35) | CLEARANCES: labels >=3pt from walls
+%   | LABELS: rho_c (cavity centre x2), sigma_c (cavity wall upper right x2), I (cavity rim right x2), E=0 (metal x2), infinity (top right, left panel) | INVARIANT RELAXED: irregular conductor drawn as a smooth ellipse (schematic redraw)
+  \begin{scope}[on background layer]
+    \draw[fill=tintmath,draw=bookfg] (0,0) ellipse (1.5 and 1.1);
+    \draw[fill=bookbg,draw=bookfg] (0,0) ellipse (0.62 and 0.44);
+    \draw[fill=tintmath,draw=bookfg] (4.2,0) ellipse (1.5 and 1.1);
+    \draw[fill=bookbg,draw=bookfg] (4.2,0) ellipse (0.62 and 0.44);
+  \end{scope}
+  \draw[->,muted] (-0.5,0.22) -- (-0.12,0.08);
+  \draw[->,muted] (0,-0.38) -- (0,-0.1);
+  \draw[->,muted] (0.5,0.22) -- (0.12,0.08);
+  \draw[->,muted] (4.2,-0.1) -- (4.2,-0.38);
+  \draw[->,muted] (3.82,-0.08) -- (3.7,0.22);
+  \draw[->,muted] (4.58,-0.08) -- (4.7,0.22);
+  \node[font=\scriptsize] at (0,0) {$\rho_c$};
+  \node[font=\scriptsize] at (4.2,0) {$\rho_c$};
+  \tlbg[above right,font=\scriptsize]{0.45,0.4}{$\sigma_c$}
+  \tlbg[above right,font=\scriptsize]{4.65,0.4}{$\sigma_c$}
+  \tlbg[right,font=\scriptsize]{0.62,0}{$I$}
+  \tlbg[right,font=\scriptsize]{4.82,0}{$I$}
+  \node[font=\scriptsize] at (-0.95,0.62) {$\vec{E}=0$};
+  \node[font=\scriptsize] at (3.25,0.62) {$\vec{E}=0$};
+  \node[font=\scriptsize] at (1.45,1.35) {$\infty$};
+\end{tikzpicture}
+\end{adjustbox}
+\figcaption[fig:shielding-infinite]{An infinite conductor with a cavity: $\rho_c$ and $\sigma_c$ alone make $\vec{E}=0$ in the metal and everywhere outside.}
+\end{center}
+
+% SRC p12: "Conclusion I FOR EVERYR"
+\begin{center}
+\textbf{\textcolor{accenthead}{CONCLUSION I: For every $\rho$ there exists a unique $\sigma$ such that $\rho$ \& $\sigma$ create a zero field everywhere outside the cavity.}}
+\end{center}
+% PAGE 12 COMPLETE

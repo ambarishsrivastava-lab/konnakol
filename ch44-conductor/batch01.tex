@@ -1,0 +1,226 @@
+% Not compiled; checked by reading only.
+% === PAGE 1 START ===
+% SRC p1: "Conductor Materials in which charges can"
+\textbf{Conductor:} Materials in which charges can freely move from one point to another (macroscopic motion is possible and not just microscopic) are called conductors. For instance metals are conductors because they have free electrons which can freely move within the matrix of the metal. The outermost shell electrons don't stay bonded to their own nucleus but depending on applied fields they can travel. In the metals electrons are as free as fish in the oceans, they are free to move within the metal matrix but not free enough to break free from the metal crystal under normal circumstances. While in non conductors electrons can't make macroscopic movements within the substance. Only small movements wrt respective nuclei are possible. Apart from metals some non metals can also permit free flow of electrons due to their crystal structure being governed by laws of quantum mechanics. For example graphite is a fairly good conductor despite being a non metal.
+
+% SRC p1: "PROPERTIES OF CONDUCTORS"
+\topic{Properties of Conductors}
+
+% SRC p1: "I ZERO FIELD PROPERTY"
+\noindent\textbf{\textcolor{accenthead}{1. Zero field property}}
+
+% SOURCE: page 1, diagram 1
+% GLOBAL ID: G1
+% FIGSPEC G1 | Three green rectangular conductor blocks in a row illustrating the zero-field property: (left) block alone with no field; (middle) block with the field turned on, external field arrows outside pointing RIGHT and free-electron arrows inside pointing LEFT; (right) same block at electrostatic equilibrium with external field arrows outside pointing RIGHT, minus signs on the left face and plus signs on the right face.
+%   | labels: "No electric field" (below left block); "Electric field turned on" (below middle block); "Electrostatic equilibrium" (below right block); "E_ext" (on the external arrows of middle and right panels); "free electrons are accelerated by field" (inside middle block)
+%   | arrows/senses: external field arrows tail left head RIGHT (three per panel, middle and right panels); electron arrows tail right head LEFT (three, middle panel)
+%   | angles: none
+%   | contacts/attachments: arrows free-floating; blocks touch nothing
+%   | layout: three equal blocks side by side | legible: yes
+\begin{center}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tikzpicture}[>=Stealth]
+% AUDIT KEY COORDS: blockL=(0,0), blockM=(3.4,0), blockR=(6.8,0), size 2.4x1.6 | CLEARANCES: E arrows 0.25 above blocks, electron arrows 0.25 inside block faces
+%   | LABELS: No electric field (below L), Electric field turned on (below M), Electrostatic equilibrium (below R), E_ext (above M arrows and above R arrows), free electrons are accelerated by field (inside M) | INVARIANT RELAXED: none
+  \begin{scope}[on background layer]
+    \draw[fill=tintmath,draw=bookfg] (0,0) rectangle ++(2.4,1.6);
+    \draw[fill=tintmath,draw=bookfg] (3.4,0) rectangle ++(2.4,1.6);
+    \draw[fill=tintmath,draw=bookfg] (6.8,0) rectangle ++(2.4,1.6);
+  \end{scope}
+  \node[below,font=\scriptsize] at (1.2,-0.05) {No electric field};
+  \node[below,font=\scriptsize] at (4.6,-0.05) {Electric field turned on};
+  \node[below,font=\scriptsize] at (8.0,-0.05) {Electrostatic equilibrium};
+  \draw[->,accentwarn,thick] (3.6,1.85) -- (4.4,1.85);
+  \draw[->,accentwarn,thick] (4.7,1.85) -- (5.5,1.85);
+  \node[above,font=\scriptsize] at (5.55,1.85) {$\vec{E}_{\text{ext}}$};
+  \draw[->,accentmath,thick] (5.55,1.15) -- (4.55,1.15);
+  \draw[->,accentmath,thick] (5.55,0.75) -- (4.55,0.75);
+  \draw[->,accentmath,thick] (5.55,0.35) -- (4.55,0.35);
+  \node[font=\scriptsize,align=center] at (4.35,0.02) {free electrons are\\accelerated by field};
+  \draw[->,accentwarn,thick] (7.0,1.85) -- (7.8,1.85);
+  \draw[->,accentwarn,thick] (8.1,1.85) -- (8.9,1.85);
+  \node[above,font=\scriptsize] at (8.95,1.85) {$\vec{E}_{\text{ext}}$};
+  \node[font=\scriptsize] at (7.05,1.2) {$-$};
+  \node[font=\scriptsize] at (7.05,0.8) {$-$};
+  \node[font=\scriptsize] at (7.05,0.4) {$-$};
+  \node[font=\scriptsize] at (9.0,1.2) {$+$};
+  \node[font=\scriptsize] at (9.0,0.8) {$+$};
+  \node[font=\scriptsize] at (9.0,0.4) {$+$};
+\end{tikzpicture}
+\end{adjustbox}
+\figcaption[fig:zero-field-panels]{Zero field property of a conductor, shown in three stages.}
+\end{center}
+
+\[
+\vec{E}_{\text{inside}} = \vec{E}_{\text{ext}} + \vec{E}_{\text{electrons}} = 0
+\]
+% PAGE 1 COMPLETE
+
+% === PAGE 2 START ===
+% SRC p2: "In steady state net electric field in"
+In steady state, net electric field in a conductor is always zero, because until the field in the matrix of a conductor becomes zero, the electrons will keep on moving against the field and hence keep diminishing the field.
+
+% SRC p2: "Example A metallic sphere is placed"
+\examplehead[ex:uniform-field-sphere]{Induced charges on a sphere in a uniform field}
+A metallic sphere is placed in a uniform external electric field $\vec{E}_0$. What is the field due to induced charges inside the sphere? Can you guess the surface charge distribution to generate this field?
+
+\textbf{Solution:} Net field inside is zero $\Rightarrow$ field due to induced charge must exactly cancel the external field $\Rightarrow \vec{E}_{\text{in}} = -\vec{E}_0$. Now we have studied that a surface charge density function of the form $\sigma = \sigma_0\cos\theta$ generates a uniform field inside of magnitude $\sigma_0/3\varepsilon_0$. Thus to generate a cancelling field our guess would be a surface charge density of the form $\sigma = \sigma_0\cos\theta$ such that
+\[
+\frac{\sigma_0}{3\varepsilon_0} = E_0 \qquad\text{or}\qquad \sigma_0 = 3\varepsilon_0 E_0.
+\]
+
+Recall that for outside points this behaves like a point dipole of dipole moment $4\pi R^3\sigma_0$.
+
+% SOURCE: page 2, diagram 1
+% GLOBAL ID: G2
+% FIGSPEC G2 | A conducting sphere sketched in the uniform external field E0: field arrows on the left point RIGHT toward the sphere, field arrows on the right point RIGHT away from it; induced minus signs on the left rim, plus signs on the right rim.
+%   | labels: E0 (above the top-left field arrow); minus signs (left rim, inside); plus signs (right rim, inside)
+%   | arrows/senses: three left field arrows tail left head RIGHT; three right field arrows tail at sphere head RIGHT
+%   | angles: none
+%   | contacts/attachments: field arrows stop at the rim; charge signs sit just inside the rim
+%   | layout: sphere centred, arrows either side | legible: yes
+\begin{center}
+\begin{adjustbox}{max width=0.55\linewidth}
+\begin{tikzpicture}[>=Stealth]
+% AUDIT KEY COORDS: O=(0,0), rS=1.0 | CLEARANCES: field arrows 0.35 clear of rim vertically, charge signs 0.15 inside rim
+%   | LABELS: E0 (above top-left arrow), - (left rim x3), + (right rim x3) | INVARIANT RELAXED: none
+  \begin{scope}[on background layer]
+    \draw[fill=tintmath,draw=bookfg] (0,0) circle (1);
+  \end{scope}
+  \draw[->,muted,thick] (-2.4,0.55) -- (-1.15,0.55);
+  \draw[->,muted,thick] (-2.4,-0.05) -- (-1.15,-0.05);
+  \draw[->,muted,thick] (-2.4,-0.65) -- (-1.15,-0.65);
+  \draw[->,muted,thick] (1.15,0.55) -- (2.4,0.55);
+  \draw[->,muted,thick] (1.15,-0.05) -- (2.4,-0.05);
+  \draw[->,muted,thick] (1.15,-0.65) -- (2.4,-0.65);
+  \node[above,font=\scriptsize] at (-1.9,0.55) {$\vec{E}_0$};
+  \node[font=\scriptsize] at (-0.83,0.5) {$-$};
+  \node[font=\scriptsize] at (-0.93,-0.05) {$-$};
+  \node[font=\scriptsize] at (-0.83,-0.6) {$-$};
+  \node[font=\scriptsize] at (0.83,0.5) {$+$};
+  \node[font=\scriptsize] at (0.93,-0.05) {$+$};
+  \node[font=\scriptsize] at (0.83,-0.6) {$+$};
+\end{tikzpicture}
+\end{adjustbox}
+\figcaption[fig:sphere-in-uniform-field]{Conducting sphere placed in a uniform external field $\vec{E}_0$: induced $-/+$ charges on the left/right rim.}
+\end{center}
+
+In case of a long cylinder also, a charge density of $\sigma = \sigma_0\cos\theta$ would appear with $\sigma_0 = 2\varepsilon_0 E_0$.
+
+% SOURCE: page 2, diagram 2
+% GLOBAL ID: G3
+% FIGSPEC G3 | A long horizontal cylinder (rectangle) in the uniform field: one field arrow on the left points RIGHT toward the cylinder, one on the right points RIGHT away; minus sign near the left end, plus sign near the right end.
+%   | labels: E0 (above the left field arrow); - (left end, inside); + (right end, inside)
+%   | arrows/senses: left arrow tail left head RIGHT; right arrow tail at cylinder head RIGHT
+%   | angles: none
+%   | contacts/attachments: arrows stop at the cylinder ends
+%   | layout: cylinder horizontal, centred | legible: yes
+\begin{center}
+\begin{adjustbox}{max width=0.5\linewidth}
+\begin{tikzpicture}[>=Stealth]
+% AUDIT KEY COORDS: cyl=(1.7,-0.5) to (1.7+3.2,0.5) | CLEARANCES: arrows stop 0.1 from cylinder ends
+%   | LABELS: E0 (above left arrow), - (left end inside), + (right end inside) | INVARIANT RELAXED: none
+  \begin{scope}[on background layer]
+    \draw[fill=tintmath,draw=bookfg] (0,0) rectangle (3.2,1.0);
+  \end{scope}
+  \draw[->,muted,thick] (-1.3,0.5) -- (-0.1,0.5);
+  \draw[->,muted,thick] (3.3,0.5) -- (4.5,0.5);
+  \node[above,font=\scriptsize] at (-0.8,0.5) {$\vec{E}_0$};
+  \node[font=\scriptsize] at (0.28,0.5) {$-$};
+  \node[font=\scriptsize] at (2.92,0.5) {$+$};
+\end{tikzpicture}
+\end{adjustbox}
+\figcaption[fig:cylinder-in-uniform-field]{Long cylinder in a uniform field: $\sigma_0 = 2\varepsilon_0 E_0$.}
+\end{center}
+
+With an infinite sheet, uniform charge densities of $+\sigma_0$ and $-\sigma_0$ will appear such that $\sigma_0/\varepsilon_0 = E_0$ or $\sigma_0 = \varepsilon_0 E_0$.
+
+% SOURCE: page 2, diagram 3
+% GLOBAL ID: G4
+% FIGSPEC G4 | A thin sheet (narrow vertical slab) carrying the two induced charge layers: plus-sigma_0 marked on the left face, minus-sigma_0 on the right face; field arrows point RIGHT on both sides of the sheet.
+%   | labels: +sigma_0 (above left face), -sigma_0 (above right face), E0 (above left arrow)
+%   | arrows/senses: left arrow tail left head RIGHT (toward sheet); right arrow tail at sheet head RIGHT
+%   | angles: none
+%   | contacts/attachments: arrows stop at the sheet faces
+%   | layout: sheet vertical at centre | legible: yes (sketch small)
+\begin{center}
+\begin{adjustbox}{max width=0.4\linewidth}
+\begin{tikzpicture}[>=Stealth]
+% AUDIT KEY COORDS: sheet=(-0.12,-1.1) to (0.12,1.1) | CLEARANCES: arrows stop 0.12 from faces
+%   | LABELS: +sigma_0 (above left face), -sigma_0 (above right face), E0 (above left arrow) | INVARIANT RELAXED: none
+  \begin{scope}[on background layer]
+    \draw[fill=tintmath,draw=bookfg] (-0.12,-1.1) rectangle (0.12,1.1);
+  \end{scope}
+  \draw[->,muted,thick] (-1.7,0) -- (-0.18,0);
+  \draw[->,muted,thick] (0.18,0) -- (1.7,0);
+  \node[above,font=\scriptsize] at (-1.0,0.05) {$\vec{E}_0$};
+  \node[above left,font=\scriptsize] at (-0.12,1.1) {$+\sigma_0$};
+  \node[above right,font=\scriptsize] at (0.12,1.1) {$-\sigma_0$};
+\end{tikzpicture}
+\end{adjustbox}
+\figcaption[fig:sheet-charge-layers]{Infinite sheet: uniform layers $+\sigma_0$ and $-\sigma_0$ with $\sigma_0 = \varepsilon_0 E_0$.}
+\end{center}
+
+This can be readily seen by Gauss' law:
+\[
+E_0 \times S + 0 \times S = \frac{\sigma_0 \times S}{\varepsilon_0}
+\quad\Rightarrow\quad \sigma_0 = \varepsilon_0 E_0.
+\]
+% PAGE 2 COMPLETE
+
+% === PAGE 3 START ===
+% SRC p3: "EXAMPLE A neutral conducting sphere is"
+\examplehead[ex:point-charge-induced]{Induced field of a sphere facing a point charge}
+A neutral conducting sphere is placed in the field of a point charge as shown in the figure (Fig.~\ref{fig:sphere-point-charge}). Find the $|\vec{E}|$ due to induced charges just below the surface at a point defined by variables $(R,\theta)$.
+
+\textbf{Solution:} Just below the surface, net field is zero $\Rightarrow$ it must exactly cancel the field due to $q$. Thus required $\vec{E}$:
+\[
+|\vec{E}| = \frac{kq}{R^2 + r^2 - 2Rr\cos\theta}.
+\]
+
+% SOURCE: page 3, diagram 1
+% GLOBAL ID: G5
+% FIGSPEC G5 | A conducting sphere (radius R) with a point charge q to its right. A line joins the centre to q; a second radius goes from the centre to a surface point P above the axis; the angle theta is marked at the centre between the two rays. The distance from centre to q reads r.
+%   | labels: R (along the radius to P), q (at the point charge, right), r (below the centre-to-q line), theta (between the two rays at the centre)
+%   | arrows/senses: none drawn apart from the radius/line segments
+%   | angles: theta at the sphere centre, between the ray toward q (0 deg) and the ray toward P (~55 deg)
+%   | contacts/attachments: P lies on the rim; q sits outside the sphere on the axis
+%   | layout: sphere left, charge right on the horizontal axis | legible: yes
+\begin{center}
+\begin{adjustbox}{max width=0.55\linewidth}
+\begin{tikzpicture}[>=Stealth]
+% AUDIT KEY COORDS: O=(0,0), R=1.3, P=(1.3*cos55,1.3*sin55), q=(3.4,0) | CLEARANCES: theta arc r=0.45 at O, labels >=3pt from lines
+%   | LABELS: R (above radius OP), q (above charge), r (below centre-to-q line), theta (mid-angle 27.5deg, outside arc) | INVARIANT RELAXED: none
+  \pgfmathsetmacro{\angP}{55}
+  \begin{scope}[on background layer]
+    \draw[fill=tintmath,draw=bookfg] (0,0) circle (1.3);
+  \end{scope}
+  \coordinate (O) at (0,0);
+  \coordinate (P) at (\angP:1.3);
+  \coordinate (Q) at (3.4,0);
+  \draw[muted] (O) -- (Q);
+  \draw[bookfg] (O) -- (P);
+  \fill[bookfg] (Q) circle (0.05);
+  \fill[bookfg] (P) circle (0.045);
+  \draw[bookfg] (O) ++(0:0.45) arc (0:\angP:0.45);
+  \node[font=\scriptsize] at (27.5:0.68) {$\theta$};
+  \node[above left,font=\scriptsize] at ($(O)!0.55!(P)$) {$R$};
+  \node[below,font=\scriptsize] at (1.7,-0.08) {$r$};
+  \node[above right,font=\scriptsize] at (Q) {$q$};
+\end{tikzpicture}
+\end{adjustbox}
+\figcaption[fig:sphere-point-charge]{Neutral conducting sphere in the field of a point charge $q$; $|\vec{E}|$ due to induced charges is asked just below the surface at $(R,\theta)$.}
+\end{center}
+
+% SRC p3: "2 ALL CHARGE GIVEN TO A"
+\topic{All Charge Given to a Conductor Resides on its Surface}
+
+This property directly follows from zero field property $\Rightarrow$ net field inside the conductor is zero $\Rightarrow$ flux through any arbitrary Gaussian surface completely in the metal matrix is zero and therefore net charge enclosed in any such surface is zero $\Rightarrow$ we can say that whatever extra charge is given to a conductor cannot reside in its matrix and $\Rightarrow$ it must reside on its surface. (In case of conductor with cavities, this charge may also be present on cavity surfaces though not necessarily).
+
+This statement is based on a macroscopic average of charges and fields and not microscopic fields. When we say field in a conductor is zero, we obviously don't mean absence of field between the nuclei and surrounding electrons. Our statement is based on a continuum model of conductors.
+
+% SRC p3: "3 ENTIRE VOLUME OF A CONDUCTOR"
+\topic{Entire Volume of a Conductor is Equipotential Volume}
+
+Since net field in the matrix of a conductor is zero $\Rightarrow$ no work done in going from one point in the matrix of the conductor to any other point. Recall the potential difference is negative
+% PAGE 3 COMPLETE
